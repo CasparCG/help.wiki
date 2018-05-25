@@ -6,9 +6,6 @@
 * [[Server Configuration]]
 * [[Vision Mixer Settings]]
 * [[Supported Video Hardware]]
-* [[Related Projects]]
-* [[List of tools, libraries and templates]]
-* [[List of clients for controlling CasparCG]]
 ### [Producers](Producers)
 * [[Color Producer]]
 * [[Decklink Producer]]
