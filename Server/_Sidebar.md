@@ -1,4 +1,6 @@
 ### [[Home]]
+
+### [Server](Server)
 * [[System Requirements]]
 * [[Getting Started]]
 * [[Server Configuration]]
@@ -7,7 +9,7 @@
 * [[Related Projects]]
 * [[List of tools, libraries and templates]]
 * [[List of clients for controlling CasparCG]]
-### [[Producers]]
+### [Producers](Producers)
 * [[Color Producer]]
 * [[Decklink Producer]]
 * [[FFMPEG Producer]]
@@ -18,7 +20,7 @@
 * [[Route Producer]]
 * [[Scene Producer]]
 ### [[Mixer]]
-### [[Consumers]]
+### [Consumers](Consumers)
 * [[Bluefish Consumer]]
 * [[Decklink Consumer]]
 * [[FFMPEG Consumer]]
