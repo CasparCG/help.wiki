@@ -28,5 +28,3 @@
 * [[Newtek Consumer]]
 * [[Screen Consumer]]
 ### [[Protocols]]
-* [[AMCP Protocol]]
-* [[OSC Protocol]]
