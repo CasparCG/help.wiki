@@ -79,3 +79,41 @@ We recommend Windows 7 64-bit (any flavor.) While CasparCG Server 2.0 is current
 Make sure you turn off the default Aero theme in Windows as it interferes with the OpenGL operation of CasparCG Server!
 
 Forums users have reported that CasparCG Server 2.0 runs without issue on Windows 8 provided Aero is turned off.
+
+## SDI and HDMI Cards
+
+You can have multiple video output cards in the same machine and address them independently. You can also mix DecklLink and Bluefish cards in the same machine, if you wish.
+
+Please note: If you don't need to output SDI, HD-SDI or HDMI signals, you can use the Screen Consumer to play content to play content directly to your monitor(s), without any special video output card.
+
+### Bluefish Technologies
+The current release of the CasparCG Server supports the Bluefish444 SDK from Bluefish Technologies and should work with all the manufacturer's cards. It has been tested and used with the following cards:
+
+* DeepBlue LT
+* Fidelity
+* Epoch Horizon
+
+All cards from Bluefish Technologies should be able to output separate fill and key to SDI.
+
+Please see the [[table of supported video cards|Supported-Video-Hardware]].
+
+#### Bluefish Card Configuration
+The Bluefish Feature App that can be downloaded from Bluefish Technologies doesn't have all the features needed to set up the SDI output correctly. Make sure you download the drivers provided with the SDK which will let you choose scaling and color spaces.
+
+When installing the driver, make sure you also install the ASIO driver and Symmetry.
+
+[[/images/Bluefish_Driver_Install_A.png]]
+
+### BlackMagic Design / DeckLink
+Please see the [[table of supported video cards|Supported-Video-Hardware]].
+
+The current release of the CasparCG Server's DeckLink Consumer uses the DeckLink SDK and should support all output cards from Blackmagic Design.
+
+If you want to play out with separate fill and key channels, you need to look for a card that has both A-SDI Out and B-SDI Out in the connection diagram/technical specs. You must also check the SD/HD capabilities of the B-channel (which is used for key output.)
+
+The Blackmagic Design DeckLink HD Extreme 3D (discontinued) and DeckLink 4K Extreme cards are the only cards from BMD that output separate fill and key to SDI in CasparCG Server in HD in perfect sync. One HD Extreme 3D/4K Extreme will output one HD-SDI channel of fill and one HD-SDI channel of key. Output separate fill and key to HDMI from these cards is not supported. If you need to get synchronized, separated fill and key output via HDMI, you will need to add external SDI-to-HDMI converters.
+
+Outputting fill and key on other BMD cards requires you to "manually" configure CasparCG Server to output an additional channel as "key-only" which cannot be fully guaranteed to stay in perfect sync, due to forces beyond our reach (the DeckLink API.)
+
+## Genlock
+Genlock is used to synchronize a signal to a common reference signal. It is supported for SDI and HD-SDI output from the Bluefish consumer and the DeckLink consumer.
