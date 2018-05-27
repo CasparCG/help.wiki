@@ -1,3 +1,5 @@
+[[/images/FFmpeg_Producer.jpg]]
+
 # Supported Media
 The FFmpeg Producer can play all media that FFmpeg can play, which includes many QuickTime video codec such as Animation, PNG, PhotoJPEG, MotionJPEG, as well as H.264, FLV, WMV and several audio codecs as well as uncompressed audio.
 
