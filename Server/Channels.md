@@ -1,4 +1,4 @@
-A CasparCG Server's channels can be compared to as a pipeline that starts with one or several input modules (called [[Producers]]) and ends with an output (called [[Consumers]])
+A CasparCG Server's channels can be compared to as a pipeline that starts with one or several input modules (called [Producers](Producers)) and ends with an output (called [Consumers](Consumers))
 
 # Layers
 Each channel can contain up to 9,999 layers of content (with both fill and key/alpha) such as video, Flash templates, Audio, images and colors, rendered by one of the producers.
