@@ -1,7 +1,9 @@
-### [[Home]]
+## [[Home]]
 
-### [Server](Server)
+## [Server](Server)
 
-### [Protocols](Protocols)
+## [Protocols](Protocols)
 * [[AMCP Protocol]]
 * [[OSC Protocol]]
+
+## [[Related Projects]]
