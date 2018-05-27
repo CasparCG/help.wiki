@@ -1,3 +1,5 @@
+[[/images/Image_Producer.jpg]]
+
 The Image Producer displays bitmap images with and without alpha channel.
 
 Please see the AMCP commands section for a complete reference of the AMCP commands used to control this module.
