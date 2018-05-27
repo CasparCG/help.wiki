@@ -1,1 +1,1 @@
-[Downloads (Releases)](http://casparcg.com/download.html) | [Downloads (Pre-releases)](http://builds.casparcg.com/) | [The New Community Forum](https://casparcgforum.org/)
+[Downloads (Releases)](http://casparcg.com/download.html) | [Downloads (Pre-releases)](http://builds.casparcg.com/) | [Community Forum](https://casparcgforum.org/)
