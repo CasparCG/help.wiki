@@ -1,3 +1,5 @@
+[[/images/Flash_Producer.jpg]]
+
 The Flash Producer uses Adobe’s Flash Player to play SWFs including full control over all dynamic content. You can even load multiple Flash files as layers that is stacked and composited by the CasparCG Server Mixer module and can then be controlled independently from a client program. Several Flash Player instances can also be loaded to get around the single-threaded nature of the current Flash Player.
 
 Please see the AMCP commands section for a complete reference of the AMCP commands used to control this module.
