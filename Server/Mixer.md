@@ -1,3 +1,5 @@
+[[/images/Mixer.jpg]]
+
 The Mixer module is where content from one (or several) producers is stacked, transformed and composited before being sent to one or several consumers.
 
 Please see the AMCP Mixer commands section for a complete reference of the AMCP commands used to control this module.
