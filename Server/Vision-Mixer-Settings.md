@@ -55,6 +55,6 @@ It is enabled in the configuration under the channel:
   </consumers>
 </channel>
 ```
-Please see `MIXER STRAIGHT_ALPHA_OUTPUT` command for information about how to change this setting in real-time, overriding the configuration.
+Please see [`MIXER STRAIGHT_ALPHA_OUTPUT`](AMCP-Protocol#mixer-straight_alpha_output) command for information about how to change this setting in real-time, overriding the configuration.
 
 Note that although straight alpha output is enabled, the material (videos, stills etc) played out by CasparCG still has to be pre-multiplied against black.
