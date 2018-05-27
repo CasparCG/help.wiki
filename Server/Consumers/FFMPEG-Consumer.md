@@ -1,3 +1,5 @@
+[[/images/Disk_Consumer.jpg]]
+
 The FFMPEG consumer records a CasparCG Server channel to a local disk. It uses FFmpeg to encode video, so if you are familiar with FFmpeg you will feel somewhat at home with the commands.
 
 The encoding will take advantage of multi-core CPUs.
