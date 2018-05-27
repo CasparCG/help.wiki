@@ -1,6 +1,5 @@
-### [[Home]]
-
-### [Server](Server)
+## [[Home]]
+## [Server](Server)
 * [[System Requirements]]
 * [[Getting Started]]
 * [[Server Configuration]]
@@ -24,4 +23,5 @@
 * [[Image Consumer]]
 * [[Newtek Consumer]]
 * [[Screen Consumer]]
-### [[Protocols]]
+## [[Protocols]]
+## [Related Projects](Related Projects)
