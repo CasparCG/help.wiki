@@ -5,6 +5,7 @@
 * [[Server Configuration]]
 * [[Vision Mixer Settings]]
 * [[Supported Video Hardware]]
+### [[Channels]]
 ### [Producers](Producers)
 * [[Color Producer]]
 * [[Decklink Producer]]
