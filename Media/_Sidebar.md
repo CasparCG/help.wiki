@@ -2,9 +2,9 @@
 ## [Server](Server)
 ## [Media](Media)
 ### [[Media: Audio]]
-### [[Media꞉ Flash Templates]]
-### [[Media꞉ HTML Templates]]
-### [[Media꞉ Images]]
-### [[Media꞉ Video]]
+### [[Media: Flash Templates]]
+### [[Media: HTML Templates]]
+### [[Media: Images]]
+### [[Media: Video]]
 ## [Protocols](Protocols)
 ## [[Related Projects]]
