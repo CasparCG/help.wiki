@@ -7,4 +7,5 @@
 ### [[Media: Images]]
 ### [[Media: Video]]
 ## [Protocols](Protocols)
+## [Guides](Guides)
 ## [[Related Projects]]
