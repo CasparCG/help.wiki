@@ -1,4 +1,4 @@
-See [Server Configuration > diagnostics](Server-Configuration#diagnostics) for configuration information.
+See [[Server > Configuration > diagnostics|Server:-Configuration#diagnostics]] for configuration information.
 
 Note: The middle dashed line indicates "real-time", thus no "time" graphs should exceed that line.
 
