@@ -1,12 +1,12 @@
 ## [[Home]]
 ## [Server](Server)
-* [[System Requirements]]
-* [[Getting Started]]
+* [[System Requirements|Server: System Requirements]]
+* [[Getting Started|Server: Getting Started]]
 * [[Diagnostics|Server: Diagnostics]]
-* [[Server Configuration]]
-* [[Vision Mixer Settings]]
-* [[Supported Video Hardware]]
-### [[Channels]]
+* [[Configuration|Server: Configuration]]
+* [[Vision Mixer Settings|Server: Vision Mixer Settings]]
+* [[Supported Video Hardware|Server: Supported Video Hardware]]
+### [[Channels|Server: Channels]]
 ### [Producers](Producers)
 * [[Color Producer]]
 * [[Decklink Producer]]
@@ -17,7 +17,7 @@
 * [[Photoshop Producer]]
 * [[Route Producer]]
 * [[Scene Producer]]
-### [[Mixer]]
+### [[Mixer|Server: Mixer]]
 ### [Consumers](Consumers)
 * [[Bluefish Consumer]]
 * [[Decklink Consumer]]
