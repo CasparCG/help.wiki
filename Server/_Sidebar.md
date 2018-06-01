@@ -2,7 +2,7 @@
 ## [Server](Server)
 * [[System Requirements]]
 * [[Getting Started]]
-* [Diagnostics]("Server: Diagnostics")
+* [Diagnostics|Server: Diagnostics]
 * [[Server Configuration]]
 * [[Vision Mixer Settings]]
 * [[Supported Video Hardware]]
