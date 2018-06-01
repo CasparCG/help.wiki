@@ -6,7 +6,7 @@ This can be used to create templated graphics similar to the Flash Producer, but
 
 Differences compared to the Flash Producer:
 
-* All compositing is done internally in CasparCG's own mixer via the [Scene Producer](https://github.com/CasparCG/server/wiki/Scene-Producer).
+* All compositing is done internally in CasparCG's own mixer via the [[Scene Producer]].
 * Easy to reference and embed other media
 * Authoring is done straight in Photoshop.
 * No programming required / possible.
