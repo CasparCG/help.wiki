@@ -14,8 +14,13 @@
 # How to use NDI
 * Install [NewTek Network Video Send.exe](http://new.tk/NetworkSendRedist).
 * Install [NewTek NDI AirSend Updater.exe](http://pages.newtek.com/NDI-Upgrader-Download-Link.html).
-* Restart your PC.
+  * You may need to fix the location of the dlls.
+
+    Copy `C:\Program Files\NewTek\NewTek NDI AirSend Updater\Processing.AirSend.x64.dll` to `C:\Windows\System32\`
+
+    Copy `C:\Program Files\NewTek\NewTek NDI AirSend Updater\Processing.AirSend.x86.dll` to `C:\Windows\SysWOW64\`
 * Configure the CasparCG Server to use a Newtek iVGA output.
+
   _(Even though it says iVGA, it will actually be outputting NDI thanks to the updated AirSend DLLs)_.
 
 ```
