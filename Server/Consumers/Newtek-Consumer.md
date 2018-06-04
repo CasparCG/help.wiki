@@ -28,4 +28,4 @@
   <newtek-ivga />
 </consumers>
 ```
-You can test using the _Video Monitor_ program that comes with the [NDI SDK](https://www.newtek.com/ndi/sdk/).
+You can test using the _Studio Monitor_ program that comes with the [NDI SDK](https://www.newtek.com/ndi/sdk/).
