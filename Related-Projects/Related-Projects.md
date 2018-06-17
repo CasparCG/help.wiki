@@ -1,7 +1,7 @@
 # Clients
 * [Playout Client from SublanTV](https://github.com/SublanTV/CasparsPlayoutClient)
 * [CasparCG-Scheduler](https://github.com/cwyark/CasparCG-Scheduler)
-* [CasparMediaPlayback](https://casparcg.com/forum/viewtopic.php?f=5&t=783#p4193)
+* [CasparMediaPlayback](https://casparcgforum.org/t/simple-video-playout/61)
 
 # Forks
 * [CasparCG based MAV ("EVS")](https://github.com/krzyc/CasparCG-Server)
