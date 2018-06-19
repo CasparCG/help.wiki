@@ -20,6 +20,8 @@ We recommend that you place your media and templates files locally, on a fast di
 * data-path: Path to folder where "data" is read from and written to. CasparCG Server will look in the data folder (and its sub folders) for data loaded by Flash templates.
 
 ```
+<configuration>
+...
  <paths>
     <media-path>C:\\casparcg\\_media\\</media-path>
     <log-path>C:\\casparcg\\_log\\</log-path>
@@ -27,6 +29,8 @@ We recommend that you place your media and templates files locally, on a fast di
     <template-path>C:\\casparcg\\_templates\\</template-path>
     <template-host>cg.fth.20</template-host>
  </paths>
+...
+</configuration>
 ```
 # log
 Available in version 2.1.0 onwards. Allows a remote client to monitor the Caspar CG Server log by connecting to the defined port, if added to the config file in the controllers section as shown below (other controllers not shown.
@@ -41,6 +45,23 @@ Available in version 2.1.0 onwards. Allows a remote client to monitor the Caspar
 </controllers>
 ```
 Implemented by [[hellgore|http://github.com/HellGore]] in this [[commit|http://github.com/CasparCG/Server/commit/5fb7f47b0a34ae5bc89207bf3172d15e06c86430]]
+
+# log-level
+Increase or decrease the amount of logging.
+Options are:
+* error
+* warning
+* info
+* debug
+* trace
+
+```xml
+<configuration>
+...
+  <log-level>info</log-level>
+...
+</configuration>
+```
 
 # diagnostics
 The diagnostics window can be opened using the AMCP command `DIAG`
