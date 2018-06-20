@@ -1,5 +1,5 @@
 Here is a list of casparcg.config files for different work.
-[https://goo.gl/FwCAHY](https://goo.gl/FwCAHY)
+[https://goo.gl/wwxcp5](https://goo.gl/wwxcp5)
 
 01_One channel Player
 
