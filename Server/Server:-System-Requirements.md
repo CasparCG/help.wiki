@@ -95,7 +95,7 @@ The current release of the CasparCG Server supports the Bluefish444 SDK from Blu
 
 All cards from Bluefish Technologies should be able to output separate fill and key to SDI.
 
-Please see the [[table of supported video cards|Supported-Video-Hardware]].
+Please see the [[table of supported video cards|Server:-Supported-Video-Hardware]].
 
 #### Bluefish Card Configuration
 The Bluefish Feature App that can be downloaded from Bluefish Technologies doesn't have all the features needed to set up the SDI output correctly. Make sure you download the drivers provided with the SDK which will let you choose scaling and color spaces.
@@ -105,7 +105,7 @@ When installing the driver, make sure you also install the ASIO driver and Symme
 [[/images/Bluefish_Driver_Install_A.png]]
 
 ### BlackMagic Design / DeckLink
-Please see the [[table of supported video cards|Supported-Video-Hardware]].
+Please see the [[table of supported video cards|Server:-Supported-Video-Hardware]].
 
 The current release of the CasparCG Server's DeckLink Consumer uses the DeckLink SDK and should support all output cards from Blackmagic Design.
 
