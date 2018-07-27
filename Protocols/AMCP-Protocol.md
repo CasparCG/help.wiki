@@ -212,7 +212,7 @@ Examples:
 
 See Animation Types for supported values for tween.
 
-See [1] for supported values for the filter command.
+See [[1]](#external-resources) for supported values for the filter command.
 
 ## LOAD
 Syntax:
@@ -1354,3 +1354,6 @@ Shows online help for a specific consumer or a list of all consumers.
 >> HELP CONSUMER Decklink Consumer
 ```
 ...Shows a detailed description of the Decklink Consumer.
+
+# External Resources
+[1] https://ffmpeg.org/ffmpeg-filters.html
