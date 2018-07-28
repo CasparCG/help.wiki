@@ -197,7 +197,7 @@ When playing and looping the clip will start at `frame`.
 
 When playing and loop the clip will end after `frames` number of frames.
 
-`auto` will cause the clip to automatically start when foreground clip has ended (without play). The clip is considered "started" after the optional transition has ended.
+`auto` will cause the clip to automatically start when foreground clip has ended (without play). The clip is considered "started" after the optional transition has ended. Note: only one clip can be queued to play automatically per layer. 
 
 Examples:
 ```
