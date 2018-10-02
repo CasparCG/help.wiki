@@ -122,31 +122,8 @@ The majority of information from CasparCG's compositing module is not yet made a
 # Example Clients
 A couple of members of the CasparCG community have constructed simple OSC example clients to demonstrate its use, these are available from the links below. Pleaes note that in both cases these are basic examples of how to use the OSC protocol and intended to help understand how it works.
 
-<table>
-
-<tbody><tr>
-<th> Client
-</th><th> Description
-</th><th> Forum post
-</th><th> Download Links
-</th></tr>
-<tr>
-<td> Caspar CG OSC Monitor
-</td><td> Same name, different author to the below one, this application shows an implementation of the OSC Server in C# allowing UDP messages generated from Caspar CG Server to be shown, a few filter options are provided to limit which messages are shown. This is tested against Caspar CG Server v2.0.7
-</td><td> N/A
-</td><td> <a href="https://github.com/duncanbarnes/Caspar-CG-OSC-Monitor" class="external free" title="https://github.com/duncanbarnes/Caspar-CG-OSC-Monitor" rel="nofollow">https://github.com/duncanbarnes/Caspar-CG-OSC-Monitor</a>
-</td></tr>
-<tr>
-<td> CasparCG OSC Monitor
-</td><td> Andy Mace's OSC Monitor shows all OSC messages provided by CasparCG Server 2.1. Please note that this client was built when Caspar used TCP communication for OSC, as Caspar now uses UDP communication, this client currently does not work.
-</td><td> <a href="http://casparcg.com/forum/viewtopic.php?f=3&amp;t=987&amp;p=5656" class="external text" title="http://casparcg.com/forum/viewtopic.php?f=3&amp;t=987&amp;p=5656" rel="nofollow">CasparCG Forum</a>
-</td><td> <a href="https://github.com/CasparCG/Tools/tree/master/csharp/OSCMonitor" class="external free" title="https://github.com/CasparCG/Tools/tree/master/csharp/OSCMonitor" rel="nofollow">https://github.com/CasparCG/Tools/tree/master/csharp/OSCMonitor</a>
-</td></tr>
-<tr>
-<td> Caspar Monitor
-</td><td> This example by forum user <a href="http://casparcg.com/forum/memberlist.php?mode=viewprofile&amp;u=776" class="external text" title="http://casparcg.com/forum/memberlist.php?mode=viewprofile&amp;u=776" rel="nofollow">Interpreter</a> shows what's currently playing on channel 1 layer 1 on a Caspar server running on localhost.
-</td><td> <a href="http://casparcg.com/forum/viewtopic.php?f=3&amp;t=967&amp;p=6748" class="external text" title="http://casparcg.com/forum/viewtopic.php?f=3&amp;t=967&amp;p=6748" rel="nofollow">CasparCG Forum</a>
-</td><td> <a href="http://www.monoscopio.se/downloads/CasparMonitor.zip" class="external free" title="http://www.monoscopio.se/downloads/CasparMonitor.zip" rel="nofollow">http://www.monoscopio.se/downloads/CasparMonitor.zip</a>
-<p><a href="http://www.monoscopio.se/downloads/CasparMonitorSource.zip" class="external free" title="http://www.monoscopio.se/downloads/CasparMonitorSource.zip" rel="nofollow">http://www.monoscopio.se/downloads/CasparMonitorSource.zip</a>
-</p>
-</td></tr></tbody></table>
+|Name|Description|Link|
+|---|---|---|
+|Caspar CG OSC Monitor|Same name, different author to the below one, this application shows an implementation of the OSC Server in C# allowing UDP messages generated from Caspar CG Server to be shown, a few filter options are provided to limit which messages are shown. This is tested against Caspar CG Server v2.0.7|[Link](https://github.com/duncanbarnes/Caspar-CG-OSC-Monitor)|
+|CasparCG OSC Monitor|Andy Mace's OSC Monitor shows all OSC messages provided by CasparCG Server 2.1. Please note that this client was built when Caspar used TCP communication for OSC, as Caspar now uses UDP communication, this client currently does not work.|[Link](https://github.com/CasparCG/Tools/tree/master/csharp/OSCMonitor)
+|Caspar Monitor|This example by forum user Interpreter shows what's currently playing on channel 1 layer 1 on a Caspar server running on localhost.|[Link](http://www.monoscopio.se/downloads/CasparMonitor.zip) [Source](http://www.monoscopio.se/downloads/CasparMonitorSource.zip)|
