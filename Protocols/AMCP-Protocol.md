@@ -1,3 +1,4 @@
+_Note: All commands may not be valid for versions newer than 2.0.x_
 # Table of Contents
 - [Communication](#communication)
 - [Special sequences](#special-sequences)
