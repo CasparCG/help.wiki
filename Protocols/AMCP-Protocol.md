@@ -1136,7 +1136,21 @@ CINF [filename:string]
 ```
 Returns information about a media file.
 
+* Filename
+* Type [STILL/MOVIE/AUDIO]
+* Filesize (Bytes)
+* Last Modified
+* Frame count
+* Frame rate/duration
+
 If a file with the same name exist in multiple directories, all of them are returned.
+
+Example:
+```
+>> CINF "AMB"
+<< #200 CINF OK
+<< "AMB" MOVIE 6445960 20170413102935 268 1/25
+```
 
 ## CLS
 Syntax:
