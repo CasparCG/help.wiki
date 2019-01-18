@@ -106,7 +106,7 @@ The Advanced Media Control Protocol (AMCP) is the main communication protocol us
   * `<0x0D><0x0A>`
   * `<13><10>`
 * The whole command string is case insensitive.
-* Since the parameters in a command is separated by spaces, you need to enclose the parameter with quotation marks if you want it to contain spaces.
+* Since the parameters in a command are separated by spaces, you need to enclose the parameters with quotation marks if you want them to contain spaces.
 
 # Special sequences
 Since bare quotation marks are used to keep parameters with spaces in one piece, there has to be another way to indicate a quotation mark in a string. Enter special sequences. They behave as in most programming languages. The escape character is the backslash `\` character. In order to get a quotation mark you enter `\"` in the command.
