@@ -46,6 +46,7 @@ _Note: All commands may not be valid for versions newer than 2.0.x_
     - [MIXER KEYER](#mixer-keyer)
     - [MIXER CHROMA](#mixer-chroma)
     - [MIXER BLEND](#mixer-blend)
+    - [MIXER INVERT](#mixer-invert)
     - [MIXER OPACITY](#mixer-opacity)
     - [MIXER BRIGHTNESS](#mixer-brightness)
     - [MIXER SATURATION](#mixer-saturation)
@@ -690,6 +691,19 @@ Examples:
 ...for getting the current blend mode
 
 See Blend Modes for supported values for blend.
+
+## MIXER INVERT
+Syntax:
+```
+MIXER [video_channel:int]-[layer:int] INVERT {invert:0,1|0}
+```
+Invert color.  Only works on layers.
+
+Example:
+```
+>> MIXER 1-10 INVERT 1
+<< 202 MIXER OK
+```
 
 ## MIXER OPACITY
 Syntax:
