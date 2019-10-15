@@ -46,3 +46,14 @@ There is another palyout client, called RedCast: http://cast.red/
 Open Playout Automation is television broadcast solution. It is in development in Polish national television broadcaster - TVP (Telewizja Polska) and intendent to become automation system for its regional channels. Currently works (as a proof-of concept, with partial functionality, however in daily broadcast) in three regional branches. Project widely profits from SVT's CasparCG. It also intensively uses FFmpeg. It can be used as a simple (even multi-) channel-in-a-box solution, as well as in much more sophisticated environment (e.g. 2 players and control workstation with additional stuff, as GPI controlled devices).
 
 https://github.com/jaskie/PlayoutAutomation
+
+## CasparCGAddIn - Excel plugin for CasparCG - Use Microsoft Excel as your CasparCG client.
+
+This Add-In is made for Microsoft Excel for Windows only.
+You can download the setup program from [here][1] and the documentation from [here][2]
+
+Open source, licensed under the Apache License.
+
+[1]: https://www.dropbox.com/s/y6l5l2yu0qt0ney/CasparCGAddIn_Setup.exe?dl=0 "Installer for MS Excel"
+[2]: https://www.dropbox.com/s/zm2xc2ulyfrysf8/CasparCG_AddIn.pdf?dl=0 "Documentation"
+[3]: https://github.com/didikunz/CasparCGAddIn "GitHub page"
