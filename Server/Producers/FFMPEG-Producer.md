@@ -152,7 +152,7 @@ Seeks in the file.
 
 Currently only supported for video files, not audio files.
 
-If two parameters are specified the first parameter sets the offset for relative seeks:
+If two parameters are specified the first parameter sets the offset for relative seeks (introduced in CasparCG Server 2.1):
 - `REL` = offset is the current playback position
 - `IN` = offset from the start (0 or as specified using `START`)
 - `OUT` = offset from start + length
@@ -168,7 +168,7 @@ Example:
 CALL 1-1 SEEK 200
 ```
 
-Example seeking to 500 frames before the end of the video:
+Example seeking to 500 frames before the end of the video (introduced in CasparCG Server 2.1):
 
 ```
 CALL 1-1 SEEK END -500
