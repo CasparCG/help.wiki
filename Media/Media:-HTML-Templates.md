@@ -79,7 +79,7 @@ for (var key in json) {
 ```
 Save your composition. Go to CCG Client, set "Send as JSON" to ON and 2 key/value pairs, e.g. "first"/"John" and "last"/"Doe".
 
-If you text boxes in the template have different names, adjust your template keys accordingly.
+If your text boxes in the template have different names, adjust your template keys accordingly.
 
 # Notes:
 
