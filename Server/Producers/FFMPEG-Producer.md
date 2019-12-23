@@ -145,19 +145,33 @@ Queries the parameter value, without changing it.
 ## SEEK
 
 ```
-SEEK [frames:int]
+SEEK [REL|IN|OUT|END] [frames:int]
 ```
 
 Seeks in the file.
 
 Currently only supported for video files, not audio files.
 
-Syntax:
+If two parameters are specified the first parameter sets the offset for relative seeks:
+- `REL` = offset is the current playback position
+- `IN` = offset from the start (0 or as specified using `START`)
+- `OUT` = offset from start + length
+- `END` = offset from end of file (duration)
 
-Returns nothing. Example:
+The second parameter can be a positive or negative number.
+
+Returns the frame the seek command skipped to.
+
+Example:
 
 ```
 CALL 1-1 SEEK 200
+```
+
+Example seeking to 500 frames before the end of the video:
+
+```
+CALL 1-1 SEEK END -500
 ```
 
 ## START
