@@ -18,7 +18,7 @@ If you are new to CasparCG, use this client to get an idea of the program.
 ## Simple Video Playout by vimlesh1975
 This Client by vimlesh1975 is a community made client and free to use. This is also known as casparmediaplayback CMP. It can be found on forum here.
 [Download Location](https://casparcgforum.org/t/simple-video-playout/61)
-![](https://casparcgforum.org/uploads/default/original/1X/0f0dc41186d18fa86d4eed94a73b2bd58caa7e2b.png)
+![](https://casparcgforum.org/uploads/default/original/1X/8830106dccb35a5eb057cfb4313f343adfa77e5b.png)
 This client has a broad band of use cases and is shipped with some templates too.
 A good start for people with no budget and no development possibilities.
 
