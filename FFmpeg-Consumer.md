@@ -12,9 +12,9 @@ Time code is currently not supported. To enable playback of a file as it is bein
 
 ### Video format
 
-The video and audio passed is from CasparCG to FFmpeg consumer as uncompressed, raw frames (BGRA(full) channel resolution and framerate) and samples (8ch 32bit 48kHz). 
+The video and audio is passed from CasparCG to the FFmpeg consumer at CasparCGs internal data format, which is 4:4:4 RGBA.
 
-It is therefore often necessary to adapt the raw video to a format appropriate for encoding by use of an FFmpeg filter chain; eg. `-filter:v format=yuv420p`. 
+It is therefore often necessary or advisable to adapt the raw video to a format appropriate for encoding by use of an FFmpeg filter chain; eg. `-filter:v format=yuv420p`. 
 
 Users have to take care of color mode, color space, range, picture format, picture size, aspect ratio, samplesize, samplerate, channel configuration (...) using a valid filter chain. Otherwise you may get unexpected results or somehow "broken files".
 
