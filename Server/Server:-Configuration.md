@@ -233,13 +233,21 @@ Allows the NewTek TriCaster series of vision mixers to receive input from Caspar
 </file>
 ```
 ## `<stream>`
-The below is an example usage for the streaming consumer configuration, there are no defaults for this consumer (note, from v2.0.7 Beta 2 onwards)
+
+From v2.0.7 Beta 2 onwards. Renamed to [`<ffmpeg>`](#ffmpeg) since v2.1.x.
+
+## `<ffmpeg>`
+The below is an example usage for the streaming consumer configuration, there are no defaults for this consumer 
+
 ```
-<stream>
+<ffmpeg>
  <path>udp://localhost:5004</path>
- <args>-vcodec libx264 -tune zerolatency -preset ultrafast -crf 25 -format mpegts -vf scale=240:180</args>
-</stream>
+ <args>-codec:v libx264 -tune:v zerolatency -preset:v ultrafast -crf:v 25 -format mpegts -filter:v scale=240:180</args>
+</ffmpeg>
 ```
+
+**NB:** ffmpeg arguments must be provided in the form '-[parameter]:[stream]', eg. -codec:v, not -vcodec, -filter:v, not -vf. Incorrect syntax will yield an "Unused option" warning in logs.
+
 Certain configuration elements applicable to multiple consumers are explained below in a little more detail.
 
 ## `<device>`
