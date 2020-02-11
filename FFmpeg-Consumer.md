@@ -18,7 +18,16 @@ It is therefore often necessary to adapt the raw video to a format appropriate f
 
 Users have to take care of color mode, color space, range, picture format, picture size, aspect ratio, samplesize, samplerate, channel configuration (...) using a valid filter chain. Otherwise you may get unexpected results or somehow "broken files".
 
-### Run-time examples
+### Statically configured example
+
+Inside the <consumer> tag of casparcg.config, this example will yield a low-latency stream sent to the local host.
+
+`<ffmpeg>`
+ `<path>udp://localhost:5004</path>`
+ `<args>-codec:v libx264 -tune:v zerolatency -preset:v ultrafast -crf:v 25 -format mpegts -filter:v scale=720:-2</args>`
+`</ffmpeg>`
+
+### Run-time example
 
 **Note:** The server returning "ADD OK" means only that the command has been received and a consumer has been created. _It does not indicate that FFmpeg has actually successfully started_. If you are experiencing problems, check the server log files. A quick way to check whether FFmpeg actually did start, is removing the stream. If you get "404 REMOVE FAILED" back, the consumer died on its own; check the logs for details.
 
