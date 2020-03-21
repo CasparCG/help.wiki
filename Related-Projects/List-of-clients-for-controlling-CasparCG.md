@@ -51,6 +51,8 @@ https://github.com/jaskie/PlayoutAutomation
 
 Use Microsoft Excel as your CasparCG client.
 
+![CasparCGAddIn for Excel](https://www.dropbox.com/s/a7bdy2t5qjb9bwl/CasparCG_AddIn.png?dl=0)
+
 This Add-In is made for Microsoft Excel for Windows only.
 You can download the setup program from [here][1] and the documentation from [here][2]. The source-code is [here][3]
 
