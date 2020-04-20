@@ -3,9 +3,11 @@
 ![](https://casparcgforum.org/uploads/default/original/1X/bcd5c7f11e70f8181ed70723a15d31fab3e12410.png)
 * [Playout Client from SublanTV](https://github.com/SublanTV/CasparsPlayoutClient)
 * [CasparCG-Scheduler](https://github.com/cwyark/CasparCG-Scheduler)
+* [TVPlay](https://github.com/jaskie/PlayoutAutomation) (playout automation used in [TVP](https://en.wikipedia.org/wiki/Telewizja_Polska))
 
 # Forks
 * [CasparCG based MAV ("EVS")](https://github.com/krzyc/CasparCG-Server)
+* [TVP's CasparCG fork](https://github.com/jaskie/Server) - fork of old 2.0.6 branch, tested for long-run stability
 
 # Libraries
 ## NodeJS
