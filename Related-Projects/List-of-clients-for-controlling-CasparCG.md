@@ -42,8 +42,8 @@ Project Files: https://www.dropbox.com/sh/2ycfcowibcq3qt6/K3fmiLgunh
 ## RedCast
 There is another palyout client, called RedCast: http://cast.red/
 
-## PlayoutAutomation
-Open Playout Automation is television broadcast solution. It is in development in Polish national television broadcaster - TVP (Telewizja Polska) and intendent to become automation system for its regional channels. Currently works (as a proof-of concept, with partial functionality, however in daily broadcast) in three regional branches. Project widely profits from SVT's CasparCG. It also intensively uses FFmpeg. It can be used as a simple (even multi-) channel-in-a-box solution, as well as in much more sophisticated environment (e.g. 2 players and control workstation with additional stuff, as GPI controlled devices).
+## TVPlay
+TVPlay aka Open Playout Automation is television MCR (master control room) play-out. It is in development in Polish national television broadcaster - TVP (Telewizja Polska) for its regional channels and now works in 13 branches. It contains simple asset manager with file and linear ingest and shallow archive. Redundancy, rundown containers, nested rundowns, secondary events, some plugins (NDI preview, branding, router control...) - it's all included. And can be operated from several places at once (i.e. for control the playout, ingest clips, preparing rundowns) with built-in access control.
 
 https://github.com/jaskie/PlayoutAutomation
 
