@@ -6,19 +6,19 @@ Inclusion the lists below does not imply endorsement of the products. Full funct
 |:---:|---|---|---|---|---|
 |:white_check_mark:|Duo 2|4xPCIE G2|1x Ref In <br>4x SDI BiDir|Up to 4 channels.<br>Synchronised key.
 |:white_check_mark:|Quad 2|8xPCIE G2|1x Ref In<br>8x SDI BiDir|Up to 8 channels.<br>Synchronised key.
-||Mini Monitor|1xPCIE G2|1x HDMI Out<br>1x SDI Out|1 channel.<br>Fill or key.
+|:white_check_mark:|Mini Monitor|1xPCIE G2|1x HDMI Out<br>1x SDI Out|1 channel.<br>Fill or key.
 ||Mini Recorder|1xPCIE G2|1x HDMI In<br>1x SDI In|1 channel
 ||Mini Monitor 4K|4xPCIE G2|
 ||Mini Recorder 4K|4xPCIE G2|
-|:white_check_mark:|SDI 4K|4xPCIE G2|
+|:white_check_mark:|SDI 4K|4xPCIE G2|1x Ref In <br>1x SDI In <br>1x SDI Out|1 channels<br>Fill or key.
 ||Studio 4K|4xPCIE G2|
 ||4K Pro|8xPCIE G2|
-||4K Extreme (6G)|4xPCIE G2|
+|:white_check_mark:|4K Extreme (6G)|4xPCIE G2|
 ||4K Extreme 12G|8xPCIE G2|
-|:white_check_mark:|4K Extreme 3D|4xPCIE|
+|:white_check_mark:|HD Extreme 3D|4xPCIE|
 ||8K Pro|8xPCIE G3|
-||Duo|4xPCIE
-|:white_check_mark:|Quad|8xPCIE
-||SDI|1xPCIE
+|:white_check_mark:|Duo|4xPCIE|1x Ref In <br>2x SDI In <br>2x SDI Out|2 channels<br>Fill or key.
+|:white_check_mark:|Quad|8xPCIE|1x Ref In <br>4x SDI In <br>4x SDI Out|4 channels<br>Fill or key.
+|:white_check_mark:|SDI|1xPCIE|1x Ref In <br>1x SDI In <br>1x SDI Out|1 channels<br>Fill or key.
 ||Studio|1xPCIE
 ||HD Extreme|4xPCIE
