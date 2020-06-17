@@ -10,7 +10,7 @@ Inclusion the lists below does not imply endorsement of the products. Full funct
 ||Mini Recorder|1xPCIE G2|1x HDMI In<br>1x SDI In|1 channel
 ||Mini Monitor 4K|4xPCIE G2|
 ||Mini Recorder 4K|4xPCIE G2|
-|:white_check_mark:|SDI 4K|4xPCIE G2|1x Ref In <br>1x SDI In <br>1x SDI Out|1 channels<br>Fill or key.
+|:white_check_mark:|SDI 4K|4xPCIE G2|1x Ref In <br>1x SDI In <br>1x SDI Out|1 input channel<br>1 output channel<br>Fill or key|Internal keyer mixes <br> CasparCG own audio.
 ||Studio 4K|4xPCIE G2|
 ||4K Pro|8xPCIE G2|
 |:white_check_mark:|4K Extreme (6G)|4xPCIE G2|
@@ -22,3 +22,7 @@ Inclusion the lists below does not imply endorsement of the products. Full funct
 |:white_check_mark:|SDI|1xPCIE|1x Ref In <br>1x SDI In <br>1x SDI Out|1 channels<br>Fill or key.
 ||Studio|1xPCIE
 ||HD Extreme|4xPCIE
+## Intensity
+|Supported|Product|Interface|Connectors|Channels|Notes|
+|:---:|---|---|---|---|---|
+|:white_check_mark:|Pro 4K|4xPCIE G2|1x HDMI In<br>1x HDMI Out<br>11x RCA I/O|1 input channel<br>1 output channel<br>Fill or key
