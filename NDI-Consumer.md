@@ -1,11 +1,21 @@
 # NDI Consumer
 Starting with CasparCG 2.3 NDI is a native citizen.
 
+_Note: you might have to install the [NDI tools](https://www.ndi.tv/tools/) for this to work?_
+
 ## Configuration file
+```
+<ndi>
+  <name>[custom name]</name>
+  <allow-fields>false [true|false]</allow-fields>
+</ndi>
+```
 
 ## AMCP
 
 `add 1 ndi name xyz`
+
+This NDI source xyz can be viewed from OBS / vMix /Tricaster in NDI sources list / network video list, with CCG PC Name and channel xyz.
 
 
 # Before version 2.3:
