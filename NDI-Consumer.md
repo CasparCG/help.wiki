@@ -1,4 +1,17 @@
-# How to use iVGA
+# NDI Consumer
+Starting with CasparCG 2.3 NDI is a native citizen.
+
+## Configuration file
+
+## AMCP
+
+`add 1 ndi name xyz`
+
+
+# Before version 2.3:
+CasparCG supported NDI only through the iVGA SDK before version 2.3
+
+## How to use iVGA
 * Install [NewTek Network Video Send.exe](http://new.tk/NetworkSendRedist).
 * Configure the CasparCG Server to use a Newtek iVGA output. 
 
@@ -11,7 +24,7 @@
 </consumers>
 ```
 
-# How to use NDI
+## How to use NDI
 * Install [NewTek Network Video Send.exe](http://new.tk/NetworkSendRedist).
 * Install [NewTek NDI AirSend Updater.exe](http://pages.newtek.com/NDI-Upgrader-Download-Link.html).
   * You may need to fix the location of the dlls.
