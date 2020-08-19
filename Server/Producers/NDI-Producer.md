@@ -13,4 +13,4 @@ To play ndi created from ‘PC_Name’ with channel ‘xyz’.
 
 For PC_name or channels that contains spaces, place the source in quote-marks:
 
-`PLAY 1-10 "ndi://PC_Name/xyz"`
+`PLAY 1-10 "ndi://PC Name/xy z"`
