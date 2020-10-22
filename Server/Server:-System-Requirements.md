@@ -1,3 +1,5 @@
+_Note: this page is outdated and should not be used as a reference any longer. For up to date information on system requirements please see the [casparcg/server](https://github.com/casparcg/server) readme file._
+
 * Intel processor capable of using [SSSE3](http://en.wikipedia.org/wiki/SSSE3) instructions. While AMD processors probably work, CasparCG Server has only been tested on Intel processors.
 * Windows 7 (64-bit) strongly recommended. CasparCG Server has also been used successfully on Windows 7 (32-bit) and Windows XP SP2 (32-bit only.)
   * **NOT SUPPORTED**: Windows 8, Windows 2003 Server and Windows Vista.
