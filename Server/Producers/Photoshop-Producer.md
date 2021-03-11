@@ -1,4 +1,4 @@
-Available from v2.3.0 (Also in 2.1.0 beta builds)
+Available in 2.1.0 beta and NRK builds
 
 The PSD Producer is a producer that can read the Adobe Photoshop .psd file format. 
 
