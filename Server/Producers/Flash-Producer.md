@@ -9,6 +9,8 @@ This producer should be considered deprecated. While it is still supported, it i
 
 It is only available on Windows builds.
 
+As of 2.3.0, the flash producer is disabled by default to discourage use. It is still fully functional, but requires manually re-enabling flash in the CasparCG config and Windows.
+
 # Supported Media
 * .ft Flash template (a SWF that has gone through the TemplateGenerator.)
 * .ct A zip-compressed folder that contains a Flash template together with media and XML data.
