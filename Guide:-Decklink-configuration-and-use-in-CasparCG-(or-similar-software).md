@@ -84,7 +84,7 @@ Similar to [a single SDI output](https://github.com/CasparCG/help/wiki/Guide%3A-
         </consumers>
     </channel>
 
-> In this example we have to make sure that `device 2` is set as a dual-connector ("SDI 3 & SDI 4"). This will give `key` on `SDI 3` and `fill` on `SDI 4`.
+> **Note:** In this example we have to make sure that `device 2` is set as a dual-connector ("SDI 3 & SDI 4"). This will give `key` on `SDI 3` and `fill` on `SDI 4`.
 
 ![Illustration of Decklink Quad 2 configured for key+fill output](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%204%20devices,%20key+fill%20pairs.svg)
 
@@ -107,7 +107,8 @@ Instead of outputing a key+fill pair to use for keying in a separate vision mixe
 > * All content (graphics, video and audio) will be added/keyed to the signal passing through.
 > * Throughput latency for the signal will only be 1 frame.
 > * The original content can still be captured by software, using `device 2` as an input.
-> * The throughput signal can not be manipulated, only added to. To do DVE effects you need to capture the input to software, which adds latency accordingly (input + software + output).
+> * The throughput signal can not be manipulated, only added to. To do DVE effects you need to capture the input to software, which adds latency accordingly (input + software + output). This also adds CPU/GPU load as the video will be processed by the software.
+> * Keying with the internal keyer is a "cheap" operation, as the CPU/GPU only has to produce the content that goes on top, and the keying is offloaded to be done by the Decklink hardware.
 
 ![Illustration of Decklink Quad 2 configured for internal keying](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%204%20devices,%20internal%20keyer%20(DSK).svg)
 
