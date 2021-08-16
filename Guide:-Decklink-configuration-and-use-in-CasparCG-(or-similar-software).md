@@ -30,7 +30,7 @@ The software address the device, and it is important to understand how the devic
 
 The 8 devices actually consist of 4 pairs of 2 devices. The pairs are devices 1+5, 2+6, 3+7, 4+8. Looking at it as physical SDI I/O, this actually means SDI 1+2, 3+4, 5+6 and 7+8 due to the interleaved layout of the devices.
 
-Each of the devices 1, 2, 3, 4 can be set as "Dual conenctor". Doing this consumes their associated device (5, 6, 7, 8), which will disappear from the system, effectively not being exposed to the software any more.
+Each of the devices 1, 2, 3, 4 can be set as "Dual-conenctor". Doing this consumes their associated device (5, 6, 7, 8), which will disappear from the system, effectively not being exposed to the software any more.
 
 ![Illustration of Decklink Quad 2 setting for connectors SDI 1 & SDI 2](https://github.com/CasparCG/help/blob/master/wiki/asssets/screenshot%20connector%20selection%20dual.png)
 
@@ -63,7 +63,7 @@ Example AMCP command:
 
 > In this example we will play `device 5` as an input on CasparCG `channel 1, layer 10`.  For this to work, please make sure that:
 >
-> * `Device 1` is set as a single-connector ("SDI 1") and not a dual connector ("SDI 1 & SDI 2"). Only then `device 5` is available to the software.
+> * `Device 1` is set as a single-connector ("SDI 1") and not a dual-connector ("SDI 1 & SDI 2"). Only then `device 5` is available to the software.
 > * `Device 5` is not already being used as an output (consumer) by any software.
 > * Your input is connected to `SDI 2`.
 
@@ -71,7 +71,7 @@ Example AMCP command:
 
 **Note:** @todo: Add documentation on default producers in config once merged: [PR 1315](https://github.com/CasparCG/server/pull/1315)
 
-## Key+Fill outputs in CasparCG (dual connetor)
+## Key+Fill outputs in CasparCG (dual-connetor)
 
 Similar to [a single SDI output](https://github.com/CasparCG/help/wiki/Guide%3A-Decklink-configuration-and-use-in-CasparCG-%28or-similar-software%29#outputs-in-casparcg-single-connector), you only address a single device in the consumer of a channel:
 
@@ -84,11 +84,11 @@ Similar to [a single SDI output](https://github.com/CasparCG/help/wiki/Guide%3A-
         </consumers>
     </channel>
 
-> In this example we have to make sure that `device 2` is set as a dual connector ("SDI 3 & SDI 4"). This will give `key` on SDI 3 and `fill` on SDI 4.
+> In this example we have to make sure that `device 2` is set as a dual-connector ("SDI 3 & SDI 4"). This will give `key` on SDI 3 and `fill` on SDI 4.
 
 ![Illustration of Decklink Quad 2 configured for key+fill output](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%204%20devices,%20key+fill%20pairs.svg)
 
-## Internal keying in CasparCG (dual connector)
+## Internal keying in CasparCG (dual-connector)
 
 Instead of outputing a key+fill pair to use for keying in a separate vision mixer, the Quad 2 has the ability to do they keying internally.
 
@@ -102,7 +102,7 @@ Instead of outputing a key+fill pair to use for keying in a separate vision mixe
         </consumers>
     </channel>
 
-> In this example, with the property `<keyer>internal</keyer>` we set `device 2` to expect a "clean" SDI input on SDI 3 and anything playing on the CasparCG channel will be keyed/superimposed on top of this signal to come out "dirty" on SDI 4. Again, we have to make sure that `device 2` is set as a dual connector ("SDI 3 & SDI 4").
+> In this example, with the property `<keyer>internal</keyer>` we set `device 2` to expect a "clean" SDI input on SDI 3 and anything playing on the CasparCG channel will be keyed/superimposed on top of this signal to come out "dirty" on SDI 4. Again, we have to make sure that `device 2` is set as a dual-connector ("SDI 3 & SDI 4").
 >
 > * All content (graphics, video and audio) will be added/keyed to the signal passing through.
 > * Throughput latency for the signal will only be 1 frame.
