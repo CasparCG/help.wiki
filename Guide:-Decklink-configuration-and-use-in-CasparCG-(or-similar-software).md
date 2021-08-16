@@ -36,8 +36,6 @@ Each of the devices 1, 2, 3, 4 can be set as "Dual conenctor". Doing this consum
 
 Any device can be configured to be an output. A CasparCG channel can have multiple `Decklink consumers`, and they will all show the same. The channel `video-mode` will be set to the Decklink device by CasparCG.
 
-Consider the following config:
-
     <channel>
         <video-mode>1080i5000</video-mode>
         <consumers>
@@ -47,7 +45,7 @@ Consider the following config:
         </consumers>
     </channel>
 
-This channel, let's assume it is the first `channel`
+> Consider the configuration above. Let's assume this is the first `channel` tag in the config, which makes this `channel 1` for CasparCG. Adding `decklink device 2` as a consumer means the channel will play on `SDI 3`, given that device 2 is set up with a single connector in the first place.
 
 ## Inputs in CasparCG (single connector)
 
