@@ -6,7 +6,7 @@
 
 **Our examples show use together with CasparCG**. However, the device-mapping and config will work similarly with software like `vMix` and `OBS`.
 
-**Tip:** Ref (`Genlock` or `Tri-level`) will always be located closes to the mother board. In most tower-cabinets that means that the card is mounted upside-down, which also means that you can read the ports left-to-right, starting with Ref., or bottom-up for rack mounted cabinets without PCI raiser cards.
+**Tip:** `Ref` (Genlock or Tri-level) will always be located closes to the mother board. In most tower-cabinets that means that the card is mounted upside-down, which also means that you can read the ports left-to-right, starting with Ref., or bottom-up for rack mounted cabinets without PCI raiser cards.
 
 ## Understanding Devices and their modes
 
