@@ -6,13 +6,13 @@
 
 **Our examples show use together with CasparCG**. However, the device-mapping and config will work similarly with software like `vMix` and `OBS`.
 
-**Tip:** `Ref` (Genlock or Tri-level) will always be located closes to the mother board. In most tower-cabinets that means that the card is mounted upside-down, which also means that you can read the ports left-to-right, starting with `Ref`, or bottom-up for rack mounted cabinets without PCI raiser cards.
+**Tip:** The `Ref` input connector (Genlock or Tri-level) will always be located closest to the motherboard. In most tower-cabinets that means that the card itself is mounted upside-down, which also means that you can locate the SDI ports left-to-right, starting with `Ref`, or bottom-up for rack mounted cabinets (without PCI raisers).
 
 ## Understanding Devices and their modes
 
 The biggest source of confusion comes from the relation between the physical SDI I/O ports and the inputs and outputs exposed to the software that will be using it. The confusion comes from the card's flexibility to operate in multiple modes. Start by considering that all SDI I/O can be switched from inputs to outputs, which makes it challenging to draw wire-diagrams without having a plan for how to utilize the card in a specific setup.
 
-Software interfaces with the card through an abstraction called a `Device`. How the card is configured decides how many devices it exposes, how they work and if they can be used as inputs or not.
+The software interfaces with the card through an abstraction called a `Device`. How the card is configured through the Desktop Video Software (Control Panel in Windows) decides how many devices it exposes, how they work and if they can be used as inputs or not.
 
 ### "Single-connector devices"
 
