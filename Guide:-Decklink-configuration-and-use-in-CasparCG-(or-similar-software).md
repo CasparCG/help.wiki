@@ -10,7 +10,7 @@
 
 ## Understanding Devices and their modes
 
-The biggest source of confusion comes from the relation between the physical SDI I/O ports and the inputs and outputs exposed to the software that will be using it. The confusion comes from the card's flexibility to operate in multiple modes. Start by considering that all SDI I/O can be switched from inputs to outputs, which makes wire-diagrams hard to draw without having a plan for how to utilize the card in a specific setup.
+The biggest source of confusion comes from the relation between the physical SDI I/O ports and the inputs and outputs exposed to the software that will be using it. The confusion comes from the card's flexibility to operate in multiple modes. Start by considering that all SDI I/O can be switched from inputs to outputs, which makes it challenging to draw wire-diagrams without having a plan for how to utilize the card in a specific setup.
 
 Software interfaces with the card through an abstraction called a `Device`. How the card is configured decides how many devices it exposes, how they work and if they can be used as inputs or not.
 
