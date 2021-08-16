@@ -1,8 +1,8 @@
 # Decklink configuration and use in CasparCG (or similar software)
 
-**Important:** Applies to Duo2 and Quad2. Some other newer (newer than Duo2/Quad2) models might have the same architecture, but anything older than Duo2/Quad2 will **not** work like described here.
+**Important:** Applies to Duo 2 and Quad 2. Some other newer (newer than Duo 2/Quad 2) models might have the same architecture, but anything older than Duo 2/Quad 2 will **not** work like described here.
 
-**In this document we will be using the Decklink Quad2 as an example**, meaning we will describe having 8 devices to configure.
+**In this document we will be using the Decklink Quad 2 as an example**, meaning we will describe having 8 devices to configure.
 
 **Our examples show use together with CasparCG**. However, the device-mapping and config will work similarly with softwares like `vMix` and `OBS`.
 
@@ -18,11 +18,11 @@ Software interfaces with the card through an abstraction called a `Device`. How
 
 The Quad 2 card has 8 devices, but only when each are configured as "Single connector". Each of the 8 `single connector devices` can be used by the software as either an input or an output.
 
-![Illustration of Decklink Quad2 setting for connectors](https://github.com/CasparCG/help/blob/master/wiki/asssets/screenshot%20connector%20selection.png)
+![Illustration of Decklink Quad 2 setting for connectors](https://github.com/CasparCG/help/blob/master/wiki/asssets/screenshot%20connector%20selection.png)
 
 The software address the device, and it is important to understand how the devices map to the physical SDI I/O. As the software will read in devices in their order, please observe how the physical SDI ordering is interleaved: SDI 1, 2, 3, 4, 5, 6, 7, 8 appears as devices 1, 5, 2, 6, 3, 7, 4, 8.
 
-![Illustration of Decklink Quad2 configured for 8 inputs or outputs](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%208%20devices,%20inputs%20or%20outputs.svg)
+![Illustration of Decklink Quad 2 configured for 8 inputs or outputs](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%208%20devices,%20inputs%20or%20outputs.svg)
 
 ### "Dual-connector devices"
 
@@ -30,7 +30,7 @@ The 8 devices actually consist of 4 pairs of 2 devices. The pairs are devices 1+
 
 Each of the devices 1, 2, 3, 4 can be set as "Dual conenctor". Doing this consumes their associated device (5, 6, 7, 8), which will disappear from the system, effectively not being exposed to the software any more.
 
-![Illustration of Decklink Quad2 setting for connectors SDI 1 & SDI 2](https://github.com/CasparCG/help/blob/master/wiki/asssets/screenshot%20connector%20selection%20dual.png)
+![Illustration of Decklink Quad 2 setting for connectors SDI 1 & SDI 2](https://github.com/CasparCG/help/blob/master/wiki/asssets/screenshot%20connector%20selection%20dual.png)
 
 ## Outputs in CasparCG (single connector)
 
@@ -82,11 +82,11 @@ Similar to [a single SDI output](https://github.com/CasparCG/help/wiki/Guide%3A-
 
 > In this example we have to make sure that `device 2` is set as a dual connector ("SDI 3 & SDI 4"). This will give `key` on SDI 3 and `fill` on SDI 4.
 
-![Illustration of Decklink Quad2 configured for key+fill output](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%204%20devices,%20key+fill%20pairs.svg)
+![Illustration of Decklink Quad 2 configured for key+fill output](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%204%20devices,%20key+fill%20pairs.svg)
 
 ## Internal keying in CasparCG (dual connector)
 
-Instead of outputing a key+fill pair to use for keying in a separate vision mixer, the Quad2 has the ability to do they keying internally.
+Instead of outputing a key+fill pair to use for keying in a separate vision mixer, the Quad 2 has the ability to do they keying internally.
 
     <channel>
         <video-mode>1080i5000</video-mode>
@@ -105,10 +105,10 @@ Instead of outputing a key+fill pair to use for keying in a separate vision mixe
 > * The original content can still be captured by software, using `device 2` as an input.
 > * The throughput signal can not be manipulated, only added to. To do DVE effects you need to capture the input to software, which adds latency accordingly (input + software + output).
 
-![Illustration of Decklink Quad2 configured for internal keying](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%204%20devices,%20internal%20keyer%20(DSK).svg)
+![Illustration of Decklink Quad 2 configured for internal keying](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%204%20devices,%20internal%20keyer%20(DSK).svg)
 
 ## Example of a mixed configuration
 
 Finally, an illustration showing that all modes can be combined. The only limitation is that "dual devices" are limited to 1, 2, 3 and 4, and all "dual devices" consumes their respective device to pair with.
 
-![Illustration of Decklink Quad2 configured for 2 inputs, 2 ouputs, 1 key+fill output and 1 internal keyer](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%20Example%201,%20mixed%20configuration.svg)
+![Illustration of Decklink Quad 2 configured for 2 inputs, 2 ouputs, 1 key+fill output and 1 internal keyer](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%20Example%201,%20mixed%20configuration.svg)
