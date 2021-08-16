@@ -22,7 +22,7 @@ The Quad 2 card has 8 devices, but only if they all are configured as "Single-co
 
 The software address the device, and it is important to understand how the devices map to the physical SDI I/O. As the software will read in devices in their order, please observe how the physical SDI ordering is interleaved: SDI 1, 2, 3, 4, 5, 6, 7, 8 appears as devices 1, 5, 2, 6, 3, 7, 4, 8.
 
-> The illustration below shows how SDI 1 appears as `device 1` to the software, but SDI 2 appears as `device 5`.
+> The illustration below shows how `SDI 1` appears as `device 1` to the software, but `SDI 2` appears as `device 5`.
 
 ![Illustration of Decklink Quad 2 configured for 8 inputs or outputs](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%208%20devices,%20inputs%20or%20outputs.svg)
 
@@ -84,7 +84,7 @@ Similar to [a single SDI output](https://github.com/CasparCG/help/wiki/Guide%3A-
         </consumers>
     </channel>
 
-> In this example we have to make sure that `device 2` is set as a dual-connector ("SDI 3 & SDI 4"). This will give `key` on SDI 3 and `fill` on SDI 4.
+> In this example we have to make sure that `device 2` is set as a dual-connector ("SDI 3 & SDI 4"). This will give `key` on `SDI 3` and `fill` on `SDI 4`.
 
 ![Illustration of Decklink Quad 2 configured for key+fill output](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%204%20devices,%20key+fill%20pairs.svg)
 
@@ -102,7 +102,7 @@ Instead of outputing a key+fill pair to use for keying in a separate vision mixe
         </consumers>
     </channel>
 
-> In this example, with the property `<keyer>internal</keyer>` we set `device 2` to expect a "clean" SDI input on SDI 3 and anything playing on the CasparCG channel will be keyed/superimposed on top of this signal to come out "dirty" on SDI 4. Again, we have to make sure that `device 2` is set as a dual-connector ("SDI 3 & SDI 4").
+> In this example, with the property `<keyer>internal</keyer>` we set `device 2` to expect a "clean" SDI input on `SDI 3` and anything playing on the CasparCG channel will be keyed/superimposed on top of this signal to come out "dirty" on `SDI 4`. Again, we have to make sure that `device 2` is set as a dual-connector ("SDI 3 & SDI 4").
 >
 > * All content (graphics, video and audio) will be added/keyed to the signal passing through.
 > * Throughput latency for the signal will only be 1 frame.
