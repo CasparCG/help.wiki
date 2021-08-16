@@ -4,7 +4,7 @@
 
 **In this document we will be using the Decklink Quad 2 as an example**, meaning we will describe having 8 devices to configure.
 
-**Our examples show use together with CasparCG**. However, the device-mapping and config will work similarly with softwares like `vMix` and `OBS`.
+**Our examples show use together with CasparCG**. However, the device-mapping and config will work similarly with software like `vMix` and `OBS`.
 
 **Tip:** Ref (`Genlock` or `Tri-level`) will always be located closes to the mother board. In most tower-cabinets that means that the card is mounted upside-down, which also means that you can read the ports left-to-right, starting with Ref. Or bottom-up for rack mounted cabinets without PCI raiser cards.
 
