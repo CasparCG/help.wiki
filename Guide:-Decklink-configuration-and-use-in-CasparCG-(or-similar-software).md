@@ -8,6 +8,17 @@
 **Tip:** Ref (_Genlock_ or _Tri-level_) will always be located closes to the mother board. In most tower-cabinets that means that the card is mounted upside-down, which also means that you can read the ports left-to-right, starting with Ref. Or bottom-up for rack mounted cabinets without PCI raiser cards.
 
 # Understanding Devices and their modes
+The biggest source of confusion comes from the relation between the physical SDI I/O ports and the inputs and outputs exposed to the software that will be using it. The confusion comes from the card's flexibility to operate in multiple modes. Start by considering that all SDI I/O can be switched from inputs to outputs, which makes wire-diagrams hard to draw without having a plan for how to utilize the card in a specific setup.
+
+Software interfaces with the card through an abstraction called a _Device_. How the card is configured decides how many devices it exposes, how they work and if they can be used as inputs or not.
+
+## "Single-connector devices"
+The Quad 2 card has 8 devices, but only when each are configured as "Single connector". Each of the 8 _single connector devices_ can be used by the software as either an input or an output.
+
+![Illustration of Decklink Quad2 setting for connectors](https://github.com/CasparCG/help/blob/8305593c9a6d9bd5865834a7280f9cc4079144d0/wiki/asssets/screenshot%20connector%20selection.png)
+
+The software address the device, and it is important to understand how the devices map to the physical SDI I/O. As the software will read in devices in their order, please observe how the physical SDI ordering is interleaved: SDI 1, 2, 3, 4, 5, 6, 7, 8 appears as devices 1, 5, 2, 6, 3, 7, 4, 8.
+
 ![Illustration of Decklink Quad2 configured for 8 inputs or outputs](https://github.com/CasparCG/help/blob/860e1149339cd46effb6b4e79a28ae654a9dd7fc/wiki/asssets/Decklink%208%20devices,%20inputs%20or%20outputs.svg)
 
 # Outputs in CasparCG (single connector)
