@@ -114,6 +114,8 @@ Instead of outputing a key+fill pair to use for keying in a separate vision mixe
 
 ## Example of a mixed configuration
 
-Finally, an illustration showing that all modes can be combined. The only limitation is that "dual devices" are limited to 1, 2, 3 and 4, and all "dual devices" consumes their respective device to pair with.
+Finally, an illustration showing that all modes can be combined. The only limitation to keep in mind is that "dual devices" are limited to 1, 2, 3 and 4, and all "dual devices" consumes their respective device to pair with.
 
 ![Illustration of Decklink Quad 2 configured for 2 inputs, 2 ouputs, 1 key+fill output and 1 internal keyer](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%20Example%201,%20mixed%20configuration.svg)
+
+> In this config CasparCG would use devices 1, 3, 4, 6 as outputs, and consume devices 2 and 8 as inputs.
