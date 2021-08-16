@@ -22,7 +22,7 @@ The Quad 2 card has 8 devices, but only if they all are configured as "Single co
 
 The software address the device, and it is important to understand how the devices map to the physical SDI I/O. As the software will read in devices in their order, please observe how the physical SDI ordering is interleaved: SDI 1, 2, 3, 4, 5, 6, 7, 8 appears as devices 1, 5, 2, 6, 3, 7, 4, 8.
 
-The illustration below shows how SDI 1 appears as `device 1` to the software, but SDI 1 appears as `device 5`.
+> The illustration below shows how SDI 1 appears as `device 1` to the software, but SDI 2 appears as `device 5`.
 
 ![Illustration of Decklink Quad 2 configured for 8 inputs or outputs](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%208%20devices,%20inputs%20or%20outputs.svg)
 
