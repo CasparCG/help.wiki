@@ -36,7 +36,7 @@ Each of the devices 1, 2, 3, 4 can be set as "Dual conenctor". Doing this consum
 
 ## Outputs in CasparCG (single connector)
 
-Any device can be configured to be an output. A CasparCG channel can have multiple `Decklink consumers`, and they will all show the same content. The channel `video-mode` will be set to the Decklink device by CasparCG.
+Any device can be configured to be an output. A CasparCG channel can have multiple `Decklink consumers`, and they will all show the same content. The channel's `video-mode` will be set as the format of the Decklink device by CasparCG.
 
     <channel>
         <video-mode>1080i5000</video-mode>
@@ -47,9 +47,9 @@ Any device can be configured to be an output. A CasparCG channel can have multip
         </consumers>
     </channel>
 
-> In this example we'll assume this is the first `channel` tag in the config, which makes this `channel 1` for CasparCG. Adding `device 2` as a consumer means the channel will play on `SDI 3`, given that device 2 is set up with a single connector in the first place.
+In this example we'll assume this is the first `channel` tag in the config, which makes this `channel 1` for CasparCG. Adding `device 2` as a consumer means the channel will play on `SDI 3`, given that device 2 is set up with a single connector in the first place.
 
-**Note:** Consumers can also be added runtime through AMCP command [ADD](https://github.com/CasparCG/help/wiki/AMCP-Protocol#add).
+> **Note:** Consumers can also be added runtime through AMCP command [ADD](https://github.com/CasparCG/help/wiki/AMCP-Protocol#add).
 
 ## Inputs in CasparCG (single connector)
 
