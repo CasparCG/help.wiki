@@ -16,7 +16,7 @@ The software interfaces with the card through an abstraction called a `Device`.Â
 
 ### "Single-connector devices"
 
-The Quad 2 card has 8 devices, but only if they all are configured as "Single connector". Each of the 8 `single connector devices` can be used by the software as either an input or an output.
+The Quad 2 card has 8 devices, but only if they all are configured as "Single-connector". Each of the 8 `single-connector devices` can be used by the software as either an input or an output.
 
 ![Illustration of Decklink Quad 2 setting for connectors](https://github.com/CasparCG/help/blob/master/wiki/asssets/screenshot%20connector%20selection.png)
 
@@ -34,7 +34,7 @@ Each of the devices 1, 2, 3, 4 can be set as "Dual conenctor". Doing this consum
 
 ![Illustration of Decklink Quad 2 setting for connectors SDI 1 & SDI 2](https://github.com/CasparCG/help/blob/master/wiki/asssets/screenshot%20connector%20selection%20dual.png)
 
-## Outputs in CasparCG (single connector)
+## Outputs in CasparCG (single-connector)
 
 Any device can be configured to be an output. A CasparCG channel can have multiple `Decklink consumers`, and they will all show the same content. The channel's `video-mode` will be set as the format of the Decklink device by CasparCG.
 
@@ -47,11 +47,13 @@ Any device can be configured to be an output. A CasparCG channel can have multip
         </consumers>
     </channel>
 
-In this example we'll assume this is the first `channel` tag in the config, which makes this `channel 1` for CasparCG. Adding `device 2` as a consumer means the channel will play on `SDI 3`, given that device 2 is set up with a single connector in the first place.
+In this example we'll assume this is the first `channel` tag in the config, which makes this `channel 1` for CasparCG. Adding `device 2` as a consumer means the channel will play on `SDI 3`, given that device 2 is set up with a single-connector in the first place.
 
 > **Note:** Consumers can also be added runtime through AMCP command [ADD](https://github.com/CasparCG/help/wiki/AMCP-Protocol#add).
 
-## Inputs in CasparCG (single connector)
+> **Important:** As you will see in [Key+fill outputs](https://github.com/CasparCG/help/wiki/Guide:-Decklink-configuration-and-use-in-CasparCG-(or-similar-software)#keyfill-outputs-in-casparcg-dual-connetor) `device 2` will actually output on `SDI 4` when in a dual-connector mdoe, and `SDI 3` will then show the key-signal.
+
+## Inputs in CasparCG (single-connector)
 
 Any device that's not already being used as a consumer can be added as an input, aka. a `producer`.
 
@@ -61,7 +63,7 @@ Example AMCP command:
 
 > In this example we will play `device 5` as an input on CasparCG `channel 1, layer 10`.  For this to work, please make sure that:
 >
-> * `Device 1` is set as a single connector ("SDI 1") and not a dual connector ("SDI 1 & SDI 2"). Only then `device 5` is available to the software.
+> * `Device 1` is set as a single-connector ("SDI 1") and not a dual connector ("SDI 1 & SDI 2"). Only then `device 5` is available to the software.
 > * `Device 5` is not already being used as an output (consumer) by any software.
 > * Your input is connected to `SDI 2`.
 
