@@ -21,6 +21,13 @@ The software address the device, and it is important to understand how the devic
 
 ![Illustration of Decklink Quad2 configured for 8 inputs or outputs](https://github.com/CasparCG/help/blob/860e1149339cd46effb6b4e79a28ae654a9dd7fc/wiki/asssets/Decklink%208%20devices,%20inputs%20or%20outputs.svg)
 
+## "Dual-connector devices"
+The 8 devices actually consist of 4 pairs of 2 devices. The pairs are devices 1+5, 2+6, 3+7, 4+8. Looking at it as physical SDI I/O, this actually means SDI 1+2, 3+4, 5+6, 7+8 due to the interleaved layout of the devices.
+
+Each of the devices 1, 2, 3, 4 can be set as "Dual conenctor". Doing this consumes their associated device (5, 6, 7, 8), which will disappear from the system, effectively not being exposed to the software any more.
+
+![Illustration of Decklink Quad2 setting for connectors SDI 1 & SDI 2](https://github.com/CasparCG/help/blob/8305593c9a6d9bd5865834a7280f9cc4079144d0/wiki/asssets/screenshot%20connector%20selection%20dual.png)
+
 # Outputs in CasparCG (single connector)
 
 # Inputs in CasparCG (single connector)
