@@ -1,4 +1,5 @@
 # Decklink configuration and use in CasparCG (or similar software)
+
 **Important:** Applies to Duo2 and Quad2. Some other newer (newer than Duo2/Quad2) models might have the same architecture, but anything older than Duo2/Quad2 will **not** work like described here.
 
 **In this document we will be using the Decklink Quad2 as an example**, meaning we will describe having 8 devices to configure.
@@ -7,12 +8,14 @@
 
 **Tip:** Ref (_Genlock_ or _Tri-level_) will always be located closes to the mother board. In most tower-cabinets that means that the card is mounted upside-down, which also means that you can read the ports left-to-right, starting with Ref. Or bottom-up for rack mounted cabinets without PCI raiser cards.
 
-# Understanding Devices and their modes
+## Understanding Devices and their modes
+
 The biggest source of confusion comes from the relation between the physical SDI I/O ports and the inputs and outputs exposed to the software that will be using it. The confusion comes from the card's flexibility to operate in multiple modes. Start by considering that all SDI I/O can be switched from inputs to outputs, which makes wire-diagrams hard to draw without having a plan for how to utilize the card in a specific setup.
 
 Software interfaces with the card through an abstraction called a _Device_. How the card is configured decides how many devices it exposes, how they work and if they can be used as inputs or not.
 
-## "Single-connector devices"
+### "Single-connector devices"
+
 The Quad 2 card has 8 devices, but only when each are configured as "Single connector". Each of the 8 _single connector devices_ can be used by the software as either an input or an output.
 
 ![Illustration of Decklink Quad2 setting for connectors](https://github.com/CasparCG/help/blob/8305593c9a6d9bd5865834a7280f9cc4079144d0/wiki/asssets/screenshot%20connector%20selection.png)
@@ -21,22 +24,35 @@ The software address the device, and it is important to understand how the devic
 
 ![Illustration of Decklink Quad2 configured for 8 inputs or outputs](https://github.com/CasparCG/help/blob/860e1149339cd46effb6b4e79a28ae654a9dd7fc/wiki/asssets/Decklink%208%20devices,%20inputs%20or%20outputs.svg)
 
-## "Dual-connector devices"
-The 8 devices actually consist of 4 pairs of 2 devices. The pairs are devices 1+5, 2+6, 3+7, 4+8. Looking at it as physical SDI I/O, this actually means SDI 1+2, 3+4, 5+6, 7+8 due to the interleaved layout of the devices.
+### "Dual-connector devices"
+
+The 8 devices actually consist of 4 pairs of 2 devices. The pairs are devices 1+5, 2+6, 3+7, 4+8. Looking at it as physical SDI I/O, this actually means SDI 1+2, 3+4, 5+6 and 7+8 due to the interleaved layout of the devices.
 
 Each of the devices 1, 2, 3, 4 can be set as "Dual conenctor". Doing this consumes their associated device (5, 6, 7, 8), which will disappear from the system, effectively not being exposed to the software any more.
 
 ![Illustration of Decklink Quad2 setting for connectors SDI 1 & SDI 2](https://github.com/CasparCG/help/blob/8305593c9a6d9bd5865834a7280f9cc4079144d0/wiki/asssets/screenshot%20connector%20selection%20dual.png)
 
-# Outputs in CasparCG (single connector)
+## Outputs in CasparCG (single connector)
 
-# Inputs in CasparCG (single connector)
+    <channel>
+        <video-mode>1080i5000</video-mode>
+        <consumers>
+            <decklink>
+                <device>2</device>
+        </decklink>
+        </consumers>
+    </channel>
 
-# Key+Fill outputs in CasparCG (dual connetor)
+## Inputs in CasparCG (single connector)
+
+## Key+Fill outputs in CasparCG (dual connetor)
+
 ![Illustration of Decklink Quad2 configured for key/fill output](https://github.com/CasparCG/help/blob/860e1149339cd46effb6b4e79a28ae654a9dd7fc/wiki/asssets/Decklink%204%20devices,%20key+fill%20pairs.svg)
 
-# Internal keying in CasparCG (dual connector)
+## Internal keying in CasparCG (dual connector)
+
 ![Illustration of Decklink Quad2 configured for internal keying](https://github.com/CasparCG/help/blob/860e1149339cd46effb6b4e79a28ae654a9dd7fc/wiki/asssets/Decklink%204%20devices,%20internal%20keyer%20(DSK).svg)
 
-# Example of a mixed configuration
+## Example of a mixed configuration
+
 ![Illustration of Decklink Quad2 configured for 2 inputs, 2 ouputs, 1 key/fill output and 1 internal keyer](https://github.com/CasparCG/help/blob/860e1149339cd46effb6b4e79a28ae654a9dd7fc/wiki/asssets/Decklink%20Example%201,%20mixed%20configuration.svg)
