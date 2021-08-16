@@ -18,11 +18,11 @@ Software interfaces with the card through an abstraction called a `Device`. How
 
 The Quad 2 card has 8 devices, but only when each are configured as "Single connector". Each of the 8 `single connector devices` can be used by the software as either an input or an output.
 
-![Illustration of Decklink Quad2 setting for connectors](https://github.com/CasparCG/help/blob/8305593c9a6d9bd5865834a7280f9cc4079144d0/wiki/asssets/screenshot%20connector%20selection.png)
+![Illustration of Decklink Quad2 setting for connectors](https://github.com/CasparCG/help/blob/master/wiki/asssets/screenshot%20connector%20selection.png)
 
 The software address the device, and it is important to understand how the devices map to the physical SDI I/O. As the software will read in devices in their order, please observe how the physical SDI ordering is interleaved: SDI 1, 2, 3, 4, 5, 6, 7, 8 appears as devices 1, 5, 2, 6, 3, 7, 4, 8.
 
-![Illustration of Decklink Quad2 configured for 8 inputs or outputs](https://github.com/CasparCG/help/blob/860e1149339cd46effb6b4e79a28ae654a9dd7fc/wiki/asssets/Decklink%208%20devices,%20inputs%20or%20outputs.svg)
+![Illustration of Decklink Quad2 configured for 8 inputs or outputs](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%208%20devices,%20inputs%20or%20outputs.svg)
 
 ### "Dual-connector devices"
 
@@ -30,7 +30,7 @@ The 8 devices actually consist of 4 pairs of 2 devices. The pairs are devices 1+
 
 Each of the devices 1, 2, 3, 4 can be set as "Dual conenctor". Doing this consumes their associated device (5, 6, 7, 8), which will disappear from the system, effectively not being exposed to the software any more.
 
-![Illustration of Decklink Quad2 setting for connectors SDI 1 & SDI 2](https://github.com/CasparCG/help/blob/8305593c9a6d9bd5865834a7280f9cc4079144d0/wiki/asssets/screenshot%20connector%20selection%20dual.png)
+![Illustration of Decklink Quad2 setting for connectors SDI 1 & SDI 2](https://github.com/CasparCG/help/blob/master/wiki/asssets/screenshot%20connector%20selection%20dual.png)
 
 ## Outputs in CasparCG (single connector)
 
@@ -38,10 +38,10 @@ Any device can be configured to be an output. A CasparCG channel can have multip
 
     <channel>
         <video-mode>1080i5000</video-mode>
-        <consumers>
-            <decklink>
-                <device>2</device>
-        </decklink>
+            <consumers>
+                <decklink>
+                    <device>2</device>
+            </decklink>
         </consumers>
     </channel>
 
@@ -59,22 +59,24 @@ Example AMCP command:
 
 > In this example we will play `decklink device 5` as an input on CasparCG `channel 1, layer 10`.  For this to work, please make sure that:
 >
-> * `Device 1` is set as a single connector ("SDI 1") and not a dual connector ("SDI 1 & SDI 2"). Only then is `device 5` available to the software.
-> * `Device 5` is not being used as an output (consumer) by any software.
-> * Your input is connected to `SDI 2`
+> * `Device 1` is set as a single connector ("SDI 1") and not a dual connector ("SDI 1 & SDI 2"). Only then `device 5` is available to the software.
+> * `Device 5` is not already being used as an output (consumer) by any software.
+> * Your input is connected to `SDI 2`.
 
-**Note:** `FORMAT` is optional in the `PLAY`-command, but can be used to play inputs of other video-formats than the channel is currently running on. I.e. `FORMAT 720P5000` on a channel with `<video-mode>1080i5000</video-mode>`. For more information, see the AMCP command [PLAY](https://github.com/CasparCG/help/wiki/AMCP-Protocol#play)
+**Note:** `FORMAT` is optional in the `PLAY`-command, but can be used to play inputs of other video-formats than the channel is currently running on. I.e. `FORMAT 720p5000` on a channel with `<video-mode>1080i5000</video-mode>`. For more information, see the AMCP command [PLAY](https://github.com/CasparCG/help/wiki/AMCP-Protocol#play)
 
 **Note:** @todo: Add documentation on default producers in config once merged: [PR 1315](https://github.com/CasparCG/server/pull/1315)
 
-## Key+Fill outputs in CasparCG (dual connector)
+## Key+Fill outputs in CasparCG (dual connetor)
 
-![Illustration of Decklink Quad2 configured for key/fill output](https://github.com/CasparCG/help/blob/860e1149339cd46effb6b4e79a28ae654a9dd7fc/wiki/asssets/Decklink%204%20devices,%20key+fill%20pairs.svg)
+Similar to a single SDI output, you only address a single device in the consumer of a channel: 
+
+![Illustration of Decklink Quad2 configured for key/fill output](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%204%20devices,%20key+fill%20pairs.svg)
 
 ## Internal keying in CasparCG (dual connector)
 
-![Illustration of Decklink Quad2 configured for internal keying](https://github.com/CasparCG/help/blob/860e1149339cd46effb6b4e79a28ae654a9dd7fc/wiki/asssets/Decklink%204%20devices,%20internal%20keyer%20(DSK).svg)
+![Illustration of Decklink Quad2 configured for internal keying](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%204%20devices,%20internal%20keyer%20(DSK).svg)
 
 ## Example of a mixed configuration
 
-![Illustration of Decklink Quad2 configured for 2 inputs, 2 ouputs, 1 key/fill output and 1 internal keyer](https://github.com/CasparCG/help/blob/860e1149339cd46effb6b4e79a28ae654a9dd7fc/wiki/asssets/Decklink%20Example%201,%20mixed%20configuration.svg)
+![Illustration of Decklink Quad2 configured for 2 inputs, 2 ouputs, 1 key/fill output and 1 internal keyer](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%20Example%201,%20mixed%20configuration.svg)
