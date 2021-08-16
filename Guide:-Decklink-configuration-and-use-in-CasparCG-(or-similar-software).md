@@ -45,7 +45,7 @@ Any device can be configured to be an output. A CasparCG channel can have multip
         </consumers>
     </channel>
 
-> Consider the configuration above. Let's assume this is the first `channel` tag in the config, which makes this `channel 1` for CasparCG. Adding `decklink device 2` as a consumer means the channel will play on `SDI 3`, given that device 2 is set up with a single connector in the first place.
+> In this example we'll assume this is the first `channel` tag in the config, which makes this `channel 1` for CasparCG. Adding `device 2` as a consumer means the channel will play on `SDI 3`, given that device 2 is set up with a single connector in the first place.
 
 **Note:** Consumers can also be added runtime through AMCP command [ADD](https://github.com/CasparCG/help/wiki/AMCP-Protocol#add).
 
@@ -57,7 +57,7 @@ Example AMCP command:
 
     PLAY 1-10 DECKLINK DEVICE 5 FORMAT 1080I5000
 
-> In this example we will play `decklink device 5` as an input on CasparCG `channel 1, layer 10`.  For this to work, please make sure that:
+> In this example we will play `device 5` as an input on CasparCG `channel 1, layer 10`.  For this to work, please make sure that:
 >
 > * `Device 1` is set as a single connector ("SDI 1") and not a dual connector ("SDI 1 & SDI 2"). Only then `device 5` is available to the software.
 > * `Device 5` is not already being used as an output (consumer) by any software.
@@ -69,7 +69,18 @@ Example AMCP command:
 
 ## Key+Fill outputs in CasparCG (dual connetor)
 
-Similar to a single SDI output, you only address a single device in the consumer of a channel: 
+Similar to [a single SDI output](https://github.com/CasparCG/help/wiki/Guide%3A-Decklink-configuration-and-use-in-CasparCG-%28or-similar-software%29#outputs-in-casparcg-single-connector), you only address a single device in the consumer of a channel:
+
+    <channel>
+        <video-mode>1080i5000</video-mode>
+            <consumers>
+                <decklink>
+                    <device>2</device>
+            </decklink>
+        </consumers>
+    </channel>
+
+> In this example we have to make sure that `device 2` is set as a dual connector ("SDI 3 & SDI 4"). This will give `key` on SDI 3 and `fill` on SDI 4.
 
 ![Illustration of Decklink Quad2 configured for key/fill output](https://github.com/CasparCG/help/blob/master/wiki/asssets/Decklink%204%20devices,%20key+fill%20pairs.svg)
 
