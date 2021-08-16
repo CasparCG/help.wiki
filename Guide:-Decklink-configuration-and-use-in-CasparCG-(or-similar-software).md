@@ -67,7 +67,7 @@ Example AMCP command:
 
 **Note:** @todo: Add documentation on default producers in config once merged: [PR 1315](https://github.com/CasparCG/server/pull/1315)
 
-## Key+Fill outputs in CasparCG (dual connetor)
+## Key+Fill outputs in CasparCG (dual connector)
 
 ![Illustration of Decklink Quad2 configured for key/fill output](https://github.com/CasparCG/help/blob/860e1149339cd46effb6b4e79a28ae654a9dd7fc/wiki/asssets/Decklink%204%20devices,%20key+fill%20pairs.svg)
 
