@@ -73,7 +73,7 @@ Example AMCP command:
 
 ## Key+Fill outputs in CasparCG (dual-connetor)
 
-Similar to [a single SDI output](https://github.com/CasparCG/help/wiki/Guide%3A-Decklink-configuration-and-use-in-CasparCG-%28or-similar-software%29#outputs-in-casparcg-single-connector), you only address a single device in the consumer of a channel:
+Similar to [a single SDI output](https://github.com/CasparCG/help/wiki/Guide%3A-Decklink-configuration-and-use-in-CasparCG-%28or-similar-software%29#outputs-in-casparcg-single-connector), you only address a single device in the consumer of a channel. Since CasparCG always operate with RGBA internally, you don't have to explicitly state that you want to produce a key+fill output. By setting the device as a dual-conector, it will work without any changes to the CasparCG config:
 
     <channel>
         <video-mode>1080i5000</video-mode>
