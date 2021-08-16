@@ -4,19 +4,19 @@
 
 **In this document we will be using the Decklink Quad2 as an example**, meaning we will describe having 8 devices to configure.
 
-**Our examples show use together with CasparCG**. However, the device-mapping and config will work similarly with softwares like _vMix_ and _OBS_.
+**Our examples show use together with CasparCG**. However, the device-mapping and config will work similarly with softwares like `vMix` and `OBS`.
 
-**Tip:** Ref (_Genlock_ or _Tri-level_) will always be located closes to the mother board. In most tower-cabinets that means that the card is mounted upside-down, which also means that you can read the ports left-to-right, starting with Ref. Or bottom-up for rack mounted cabinets without PCI raiser cards.
+**Tip:** Ref (`Genlock` or `Tri-level`) will always be located closes to the mother board. In most tower-cabinets that means that the card is mounted upside-down, which also means that you can read the ports left-to-right, starting with Ref. Or bottom-up for rack mounted cabinets without PCI raiser cards.
 
 ## Understanding Devices and their modes
 
 The biggest source of confusion comes from the relation between the physical SDI I/O ports and the inputs and outputs exposed to the software that will be using it. The confusion comes from the card's flexibility to operate in multiple modes. Start by considering that all SDI I/O can be switched from inputs to outputs, which makes wire-diagrams hard to draw without having a plan for how to utilize the card in a specific setup.
 
-Software interfaces with the card through an abstraction called a _Device_. How the card is configured decides how many devices it exposes, how they work and if they can be used as inputs or not.
+Software interfaces with the card through an abstraction called a `Device`. How the card is configured decides how many devices it exposes, how they work and if they can be used as inputs or not.
 
 ### "Single-connector devices"
 
-The Quad 2 card has 8 devices, but only when each are configured as "Single connector". Each of the 8 _single connector devices_ can be used by the software as either an input or an output.
+The Quad 2 card has 8 devices, but only when each are configured as "Single connector". Each of the 8 `single connector devices` can be used by the software as either an input or an output.
 
 ![Illustration of Decklink Quad2 setting for connectors](https://github.com/CasparCG/help/blob/8305593c9a6d9bd5865834a7280f9cc4079144d0/wiki/asssets/screenshot%20connector%20selection.png)
 
@@ -34,6 +34,10 @@ Each of the devices 1, 2, 3, 4 can be set as "Dual conenctor". Doing this consum
 
 ## Outputs in CasparCG (single connector)
 
+Any device can be configured to be an output. A CasparCG channel can have multiple `Decklink consumers`, and they will all show the same. The channel `video-mode` will be set to the Decklink device by CasparCG.
+
+Consider the following config:
+
     <channel>
         <video-mode>1080i5000</video-mode>
         <consumers>
@@ -42,6 +46,8 @@ Each of the devices 1, 2, 3, 4 can be set as "Dual conenctor". Doing this consum
         </decklink>
         </consumers>
     </channel>
+
+This channel, let's assume it is the first `channel`
 
 ## Inputs in CasparCG (single connector)
 
