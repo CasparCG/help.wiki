@@ -34,7 +34,7 @@ Each of the devices 1, 2, 3, 4 can be set as "Dual conenctor". Doing this consum
 
 ## Outputs in CasparCG (single connector)
 
-Any device can be configured to be an output. A CasparCG channel can have multiple `Decklink consumers`, and they will all show the same. The channel `video-mode` will be set to the Decklink device by CasparCG.
+Any device can be configured to be an output. A CasparCG channel can have multiple `Decklink consumers`, and they will all show the same content. The channel `video-mode` will be set to the Decklink device by CasparCG.
 
     <channel>
         <video-mode>1080i5000</video-mode>
@@ -47,7 +47,25 @@ Any device can be configured to be an output. A CasparCG channel can have multip
 
 > Consider the configuration above. Let's assume this is the first `channel` tag in the config, which makes this `channel 1` for CasparCG. Adding `decklink device 2` as a consumer means the channel will play on `SDI 3`, given that device 2 is set up with a single connector in the first place.
 
+**Note:** Consumers can also be added runtime through AMCP command [ADD](https://github.com/CasparCG/help/wiki/AMCP-Protocol#add).
+
 ## Inputs in CasparCG (single connector)
+
+Any device that's not already being used as a consumer can be added as an input, aka. a `producer`.
+
+Example AMCP command:
+
+    PLAY 1-10 DECKLINK DEVICE 5 FORMAT 1080I5000
+
+> In this example we will play `decklink device 5` as an input on CasparCG `channel 1, layer 10`.  For this to work, please make sure that:
+>
+> * `Device 1` is set as a single connector ("SDI 1") and not a dual connector ("SDI 1 & SDI 2"). Only then is `device 5` available to the software.
+> * `Device 5` is not being used as an output (consumer) by any software.
+> * Your input is connected to `SDI 2`
+
+**Note:** `FORMAT` is optional in the `PLAY`-command, but can be used to play inputs of other video-formats than the channel is currently running on. I.e. `FORMAT 720P5000` on a channel with `<video-mode>1080i5000</video-mode>`. For more information, see the AMCP command [PLAY](https://github.com/CasparCG/help/wiki/AMCP-Protocol#play)
+
+**Note:** @todo: Add documentation on default producers in config once merged: [PR 1315](https://github.com/CasparCG/server/pull/1315)
 
 ## Key+Fill outputs in CasparCG (dual connetor)
 
