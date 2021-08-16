@@ -1,8 +1,8 @@
-# Decklink configuration and use in CasparCG (or similar software)
+# Decklink card configuration for use in CasparCG (or similar software)
 
-**Important:** Applies to Duo 2 and Quad 2. Some other newer (newer than Duo 2/Quad 2) models might have the same architecture, but anything older than Duo 2/Quad 2 will **not** work like described here.
+**Important:** Applies to _Duo 2_ and _Quad 2_ card. Some other card models (newer than _Duo 2_/_Quad 2_) might have the same architecture, but anything older than _Duo 2_/_Quad 2_ will **not** work as described below.
 
-**In this document we will be using the Decklink Quad 2 as an example**, meaning we will describe having 8 devices to configure.
+**In this document we will be using the _Decklink Quad 2_ as an example**, meaning we will describe having 8 configurable devices.
 
 **Our examples show use together with CasparCG**. However, the device-mapping will work similarly with software like `vMix` and `OBS`.
 
