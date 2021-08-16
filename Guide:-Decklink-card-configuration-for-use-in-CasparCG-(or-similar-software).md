@@ -4,19 +4,19 @@
 
 **In this document we will be using the _Decklink Quad 2_ as an example**, meaning we will describe having 8 configurable devices.
 
-**Our examples show use together with CasparCG**. However, the device-mapping will work similarly with software like `vMix` and `OBS`.
+**Our examples show use together with CasparCG**. However, the device-mapping will work similarly with software like _vMix_ and _OBS_.
 
-**Tip:** The `Ref` input connector (Genlock or Tri-level) will always be located closest to the motherboard. In most tower-cabinets that means that the card itself is mounted upside-down, which also means that you can locate the SDI ports left-to-right, starting with `Ref`, or bottom-up for rack mounted cabinets (without PCI raisers).
+**Tip:** The `Ref` input connector (used for _Genlock_ or _Tri-level_) will always be located closest to the motherboard. In most PC tower cabinets that means that the card itself is mounted upside-down, which also means that you can locate the SDI ports left-to-right, starting with `Ref`, or bottom-up for rack-mounted cabinets (without PCI raisers).
 
 ## Understanding Devices and their modes
 
-The biggest source of confusion comes from the relation between the physical SDI I/O ports and the inputs and outputs exposed to the software that will be using it. The confusion comes from the card's flexibility to operate in multiple modes. Start by considering that all SDI I/O can be switched from inputs to outputs, which makes it challenging to draw wire-diagrams without having a plan for how to utilize the card in a specific setup.
+The biggest source of confusion comes from the relation between the physical SDI I/O ports and the inputs and outputs exposed to the software that will be using it. The confusion comes from the card's flexibility to operate in multiple modes. Start by considering that all SDI I/O can be switched from inputs to outputs, which makes it challenging to draw wire diagrams without having a plan for how the card will be in a specific setup.
 
-The software interfaces with the card through an abstraction called a `Device`. How the card is configured through the Desktop Video Software (Control Panel in Windows) decides how many devices it exposes, how they work and if they can be used as inputs or not.
+The software interfaces with the card through an abstraction called a `Device`. Configuring the card through the _Desktop Video Software_ (found in the _Windows Control Panel_) decides how many devices it exposes, how they work, and if they are used as inputs or not.
 
 ### "Single-connector devices"
 
-The Quad 2 card has 8 devices, but only if they all are configured as "Single-connector". Each of the 8 `single-connector devices` can be used by the software as either an input or an output.
+The _Quad 2_ card has 8 devices, but only if they all are configured as "Single connector". Each of the 8 `single-connector devices` can be used by the software as either an input or an output.
 
 ![Illustration of Decklink Quad 2 setting for connectors](https://github.com/CasparCG/help/blob/master/wiki/asssets/screenshot%20connector%20selection.png)
 
