@@ -49,13 +49,13 @@ Any device can be configured to be an output. A CasparCG channel can have multip
 
 In this example we'll assume this is the first `channel` tag in the config, which makes this `channel 1` for CasparCG. Adding `device 2` as a consumer means the channel will play on `SDI 3`, given that device 2 is set up with a single-connector in the first place.
 
-> **Note:** Consumers can also be added runtime through AMCP command [ADD](https://github.com/CasparCG/help/wiki/AMCP-Protocol#add).
+> **Note:** Consumers can also be added runtime through the AMCP [ADD](https://github.com/CasparCG/help/wiki/AMCP-Protocol#add) command.
 
-> **Important:** As you will see in [Key+fill outputs](https://github.com/CasparCG/help/wiki/Guide:-Decklink-configuration-and-use-in-CasparCG-(or-similar-software)#keyfill-outputs-in-casparcg-dual-connetor) `device 2` will actually output on `SDI 4` when in a dual-connector mdoe, and `SDI 3` will then show the key-signal.
+> **Important:** As you will see with [Key+fill outputs](https://github.com/CasparCG/help/wiki/Guide:-Decklink-configuration-and-use-in-CasparCG-(or-similar-software)#keyfill-outputs-in-casparcg-dual-connetor), `device 2` will actually output on `SDI 4` when in a dual-connector mode, and `SDI 3` will then show the key-signal.
 
 ## Inputs in CasparCG (single-connector)
 
-Any device that's not already being used as a consumer can be added as an input, aka. a `producer`.
+Any device that's not already being used as a consumer can be added as an input, also known as a `producer`.
 
 Example AMCP command:
 
@@ -63,11 +63,11 @@ Example AMCP command:
 
 > In this example we will play `device 5` as an input on CasparCG `channel 1, layer 10`.  For this to work, please make sure that:
 >
-> * `Device 1` is set as a single-connector ("SDI 1") and not a dual-connector ("SDI 1 & SDI 2"). Only then `device 5` is available to the software.
+> * `Device 1` is set as a single-connector ("SDI 1") and not a dual-connector ("SDI 1 & SDI 2"). Only then `device 5` is actually available to the software.
 > * `Device 5` is not already being used as an output (consumer) by any software.
 > * Your input is connected to `SDI 2`.
 
-**Note:** `FORMAT` is optional in the `PLAY`-command, but can be used to play inputs of other video-formats than the channel is currently running on. I.e. `FORMAT 720p5000` on a channel with `<video-mode>1080i5000</video-mode>`. For more information, see the AMCP command [PLAY](https://github.com/CasparCG/help/wiki/AMCP-Protocol#play)
+**Note:** `FORMAT` is optional in the `PLAY`-command, but can be used to play inputs of other video-formats than the channel is currently running on. For example `FORMAT 720p5000` on a channel with `<video-mode>1080i5000</video-mode>`. For more information, see the AMCP [PLAY](https://github.com/CasparCG/help/wiki/AMCP-Protocol#play) command.
 
 **Note:** @todo: Add documentation on default producers in config once merged: [PR 1315](https://github.com/CasparCG/server/pull/1315)
 
