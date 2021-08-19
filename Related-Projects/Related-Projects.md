@@ -15,3 +15,5 @@
 * [casparcg-connection from SuperFlyTV](https://github.com/SuperFlyTV/casparcg-connection)
 ## PHP
 * [CasparCG-PHP-ServerConnection](https://github.com/tjenkinson/CasparCG-PHP-ServerConnection)
+## Go
+* [Go client for AMCP](https://github.com/sean-callahan/amcp)
