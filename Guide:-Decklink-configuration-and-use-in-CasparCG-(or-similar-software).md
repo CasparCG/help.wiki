@@ -4,23 +4,23 @@
 
 **In this document we will be using the _Decklink Quad 2_ as an example**, meaning we will describe having 8 configurable devices.
 
-**Our examples show use together with CasparCG**. However, the device-mapping will work similarly with software like _vMix_ and _OBS_.
+**Our examples shows usage together with CasparCG**. However, the device-mapping will work similarly with software like _vMix_ and _OBS_.
 
 **Tip:** The `Ref` input connector (used for _Genlock_ or _Tri-level_) will always be located closest to the motherboard. In most PC tower cabinets that means that the card itself is mounted upside-down, which also means that you can locate the SDI ports left-to-right, starting with `Ref`, or bottom-up for rack-mounted cabinets (without PCI raisers).
 
 ## Understanding Devices and their modes
 
-The biggest source of confusion comes from the relation between the physical SDI I/O ports and the inputs and outputs exposed to the software that will be using it. The confusion comes from the card's flexibility to operate in multiple modes. Start by considering that all SDI I/O can be switched from inputs to outputs, which makes it challenging to draw wire diagrams without having a plan for how the card will be in a specific setup.
+The biggest source of confusion comes from the relation between the physical SDI I/O ports and the inputs and outputs exposed to the software that will be using it. The confusion comes from the card's flexibility to operate in multiple modes. Start by considering that all SDI I/O can be switched from inputs to outputs, which makes it a challenge to draw wire diagrams without having a plan for how the card will be used in a specific setup.
 
-The software interfaces with the card through an abstraction called a `Device`. Configuring the card through the _Desktop Video Software_ (found in the _Windows Control Panel_) decides how many devices it exposes, how they work, and if they are used as inputs or not.
+The software interfaces with the card through an abstraction named a `Device`. Configuring the card through the _Desktop Video Software_ (found in the _Windows Control Panel_) decides how many devices it exposes, how they work, and if they are used as inputs or not.
 
 ### "Single-connector devices"
 
-The _Quad 2_ card has 8 devices, but only if they all are configured as "Single connector". Each of the 8 `single-connector devices` can be used by the software as either an input or an output.
+The _Quad 2_ card has 8 devices, but only if they all are configured as "Single connector". Each of the 8 `single-connector devices` can be used by the software as either an input, or an output.
 
 ![Illustration of Decklink Quad 2 setting for connectors](https://github.com/CasparCG/help/blob/master/wiki/asssets/screenshot%20connector%20selection.png)
 
-The software address the device, and it is important to understand how the devices map to the physical SDI I/O. As the software will read in devices in their order, please observe how the physical SDI ordering is interleaved: SDI 1, 2, 3, 4, 5, 6, 7, 8 appears as devices 1, 5, 2, 6, 3, 7, 4, 8.
+The software addresses the device, and it is important to understand how the devices map to the physical SDI I/O. As the software will read the devices in their order, please observe how the physical SDI ordering is interleaved: SDI 1, 2, 3, 4, 5, 6, 7, 8 appears as devices 1, 5, 2, 6, 3, 7, 4, 8.
 
 > The illustration below shows how `SDI 1` appears as `device 1` to the software, but `SDI 2` appears as `device 5`.
 
@@ -30,7 +30,7 @@ The software address the device, and it is important to understand how the devic
 
 The 8 devices actually consist of 4 pairs of 2 devices. The pairs are devices 1+5, 2+6, 3+7, 4+8. Looking at it as physical SDI I/O, this actually means SDI 1+2, 3+4, 5+6 and 7+8 due to the interleaved layout of the devices.
 
-Each of the devices 1, 2, 3, 4 can be set as "Dual-conenctor". Doing this consumes their associated device (5, 6, 7, 8), which will disappear from the system, effectively not being exposed to the software any more.
+Each of the devices 1, 2, 3, 4 can be set as "Dual-Connnector". Doing this consumes the associated devices (5, 6, 7, 8), which will disappear from the system, effectively stops the connectors being exposed in the software.
 
 ![Illustration of Decklink Quad 2 setting for connectors SDI 1 & SDI 2](https://github.com/CasparCG/help/blob/master/wiki/asssets/screenshot%20connector%20selection%20dual.png)
 
@@ -67,13 +67,13 @@ Example AMCP command:
 > * `Device 5` is not already being used as an output (consumer) by any software.
 > * Your input is connected to `SDI 2`.
 
-**Note:** `FORMAT` is optional in the `PLAY`-command, but can be used to play inputs of other video-formats than the channel is currently running on. For example `FORMAT 720p5000` on a channel with `<video-mode>1080i5000</video-mode>`. For more information, see the AMCP [PLAY](https://github.com/CasparCG/help/wiki/AMCP-Protocol#play) command.
+**Note:** `FORMAT` is optional in the `PLAY`-command, but can be used to play inputs of other video-formats that the channel is currently running on. For example `FORMAT 720p5000` on a channel with `<video-mode>1080i5000</video-mode>`. For more information, see the AMCP [PLAY](https://github.com/CasparCG/help/wiki/AMCP-Protocol#play) command.
 
 **Note:** @todo: Add documentation on default producers in config once merged: [PR 1315](https://github.com/CasparCG/server/pull/1315)
 
 ## Key+Fill outputs in CasparCG (dual-connetor)
 
-Similar to [a single SDI output](https://github.com/CasparCG/help/wiki/Guide%3A-Decklink-configuration-and-use-in-CasparCG-%28or-similar-software%29#outputs-in-casparcg-single-connector), you only address a single device in the consumer of a channel. Since CasparCG always operate with RGBA internally, you don't have to explicitly state that you want to produce a key+fill output. By setting the device as a dual-conector, it will work without any changes to the CasparCG config:
+Similar to [a single SDI output](https://github.com/CasparCG/help/wiki/Guide%3A-Decklink-configuration-and-use-in-CasparCG-%28or-similar-software%29#outputs-in-casparcg-single-connector), you can only address a single device in the consumer of a channel. Since CasparCG always operate with RGBA internally, you don't have to explicitly state that you want to produce a key+fill output. By setting the device as a dual-connector, it will work without any changes to the CasparCG config:
 
     <channel>
         <video-mode>1080i5000</video-mode>
