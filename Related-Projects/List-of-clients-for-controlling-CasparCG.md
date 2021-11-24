@@ -24,6 +24,10 @@ This Client by vimlesh1975 is a community made client and free to use. This is a
 This client has a broad band of use cases and is shipped with some templates too.
 A good start for people with no budget and no development possibilities.
 
+## React Casparc Client by vimlesh1975
+Fabricjs canvas based designer and player.
+
+https://casparcgforum.org/t/react-caspar-client/4375
 
 ## Caspar's Playout Client by mcdikki
 Caspar's Playout Client is a client with focus on playout and is able of hierarchical playlists by mcdikki.
