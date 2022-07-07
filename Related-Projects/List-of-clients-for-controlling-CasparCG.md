@@ -28,7 +28,8 @@ A good start for people with no budget and no development possibilities.
 Fabricjs canvas based designer and player.
 
 https://casparcgforum.org/t/react-caspar-client/4375
-Online Clint https://vimlesh1975.github.io/ReactCasparClient/
+Online Client 
+https://vimlesh1975.github.io/ReactCasparClient/
 ![](https://casparcgforum.org/uploads/default/original/2X/b/b0ecf95606dca2ebe401b95f4d802bcc0c58f24d.png)
 ## Caspar's Playout Client by mcdikki
 Caspar's Playout Client is a client with focus on playout and is able of hierarchical playlists by mcdikki.
