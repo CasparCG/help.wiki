@@ -31,19 +31,14 @@ https://casparcgforum.org/t/react-caspar-client/4375
 Online Client 
 https://vimlesh1975.github.io/ReactCasparClient/
 ![](https://casparcgforum.org/uploads/default/original/2X/b/b0ecf95606dca2ebe401b95f4d802bcc0c58f24d.png)
-## Caspar's Playout Client by mcdikki
-Caspar's Playout Client is a client with focus on playout and is able of hierarchical playlists by mcdikki.
-and the program on github https://github.com/SublanTV/CasparsPlayoutClient
+
+
 
 
 ## StudioLive by cambell
 StudioLive is a web-based client for studios by cambell.
 You can find it on github https://github.com/saygoweb/studiolive
 
-
-## Yet another Vision Client by Interpreter
-Yet another Vision Client is a client for vision mixing/switching with CasparCG by Interpreter.
-You can find it here http://www.monoscopio.se/downloads/CasparVision.php
 
 
 ## Scoreboard-client for Fistball / Faustball
@@ -70,11 +65,6 @@ This Add-In is made for Microsoft Excel for Windows only.
 You can download the setup program from [here][1] and the documentation from [here][2]. The source-code is [here][3]
 
 Open source, licensed under the Apache License.
-
-
-## OpenSloMo - SloMo client based on modified CasparCG
-
-OpenSloMo is a free broadcasting slow motion Replay software. It is made for those who do not want to pay for a professional slowmo devices like EVS but who want to have the same functions in their environment.[OpenSloMo](http://openslomo.ru/en/home)
 
 
 ## FolderPlayout
