@@ -1105,6 +1105,10 @@ Lists thumbnails.
 
 if the optional sub_directory is specified only the thumbnails in that sub directory will be returned.
 
+* Filename
+* Last Modified
+* Filesize (Bytes)
+
 Examples:
 ```
 >> THUMBNAIL LIST
@@ -1153,7 +1157,7 @@ Returns information about a media file.
 * Filename
 * Type [STILL/MOVIE/AUDIO]
 * Filesize (Bytes)
-* Last Modified
+* Last Modified (YYYYMMDDTHHmmss)
 * Frame count
 * Frame rate/duration
 
@@ -1174,6 +1178,13 @@ CLS {[sub_directory:string]}
 Lists media files in the media folder. Use the command INFO PATHS to get the path to the media folder.
 
 if the optional sub_directory is specified only the media files in that sub directory will be returned.
+
+* Filename
+* Type [STILL/MOVIE/AUDIO]
+* Filesize (Bytes)
+* Last Modified
+* Frame count
+* Frame rate/duration
 
 ## FLS
 Syntax:
