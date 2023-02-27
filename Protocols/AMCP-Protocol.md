@@ -1106,7 +1106,7 @@ Lists thumbnails.
 if the optional sub_directory is specified only the thumbnails in that sub directory will be returned.
 
 * Filename
-* Last Modified
+* Last Modified (YYYYMMDDTHHmmss)
 * Filesize (Bytes)
 
 Examples:
@@ -1157,7 +1157,7 @@ Returns information about a media file.
 * Filename
 * Type [STILL/MOVIE/AUDIO]
 * Filesize (Bytes)
-* Last Modified (YYYYMMDDTHHmmss)
+* Last Modified (YYYYMMDDHHmmss)
 * Frame count
 * Frame rate/duration
 
@@ -1182,7 +1182,7 @@ if the optional sub_directory is specified only the media files in that sub dire
 * Filename
 * Type [STILL/MOVIE/AUDIO]
 * Filesize (Bytes)
-* Last Modified
+* Last Modified (YYYYMMDDHHmmss)
 * Frame count
 * Frame rate/duration
 
