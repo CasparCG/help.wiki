@@ -32,8 +32,12 @@ Online Client
 https://vimlesh1975.github.io/ReactCasparClient/
 ![](https://casparcgforum.org/uploads/default/original/2X/b/b0ecf95606dca2ebe401b95f4d802bcc0c58f24d.png)
 
+## Web Animator by vimlesh1975
+Fabricjs canvas based Animator and player.
 
-
+Online Client 
+https://vimlesh1975.github.io/ReactCasparClient/WebAnimator
+![WebAnimator](https://github.com/CasparCG/help/assets/4338487/df4fb118-a5d9-4352-b972-3174a8f767fc)
 
 ## StudioLive by cambell
 StudioLive is a web-based client for studios by cambell.
