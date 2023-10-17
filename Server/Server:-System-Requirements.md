@@ -4,7 +4,7 @@ _Note: this page is outdated and should not be used as a reference any longer. F
 * Windows 7 (64-bit) strongly recommended. CasparCG Server has also been used successfully on Windows 7 (32-bit) and Windows XP SP2 (32-bit only.)
   * **NOT SUPPORTED**: Windows 8, Windows 2003 Server and Windows Vista.
 * A graphics card (GPU) capable of OpenGL 3.0 is required. We strongly recommend that you use a separate graphics card, and avoid using the built-in GPU that exists in many CPUs, since your performance will suffer.
-* [Microsoft Visual C++ 2010 Redistributable Package](http://www.microsoft.com/download/en/details.aspx?id=5555) must be installed.
+* [Microsoft Visual C++ 2010 Redistributable Package](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) must be installed.
 * [Microsoft .NET Framework (version 4.0 or later)](http://go.microsoft.com/fwlink/?LinkId=225702) must be installed.
 * For Flash template support:
   * Uninstall any previous version of the Adobe Flash Player using this file: [Flash Player uninstaller](http://download.macromedia.com/get/flashplayer/current/support/uninstall_flash_player.exe)
