@@ -27,6 +27,7 @@ _Note: All commands may not be valid for versions newer than 2.0.x_
     - [LOG CATEGORY](#log-category)
     - [SET](#set)
     - [LOCK](#lock)
+    - [PING](#ping)
 - [Data Commands](#data-commands)
     - [DATA STORE](#data-store)
     - [DATA RETRIEVE](#data-retrieve)
@@ -96,6 +97,10 @@ _Note: All commands may not be valid for versions newer than 2.0.x_
     - [HELP](#help)
     - [HELP PRODUCER](#help-producer)
     - [HELP CONSUMER](#help-consumer)
+- [Batching](#batching-commands)
+    - [BEGIN](#begin)
+    - [COMMIT](#commit)
+    - [DISCARD](#discard)
 
 # Communication
 The Advanced Media Control Protocol (AMCP) is the main communication protocol used to control and query CasparCG Server.
@@ -453,6 +458,24 @@ Examples:
 >> LOCK 1 RELEASE
 >> LOCK 1 CLEAR
 ```
+
+## PING
+Syntax:
+```
+PING {[token:string]}
+```
+Ensures connection and AMCP parser is alive and running.  
+An arbitrary amount of tokens can be provided in the `PING` which will be included in the `PONG`.
+
+Examples:
+```
+>> PING abc
+<< PONG abc
+
+>> PING
+<< PONG
+```
+
 # Data Commands
 ## DATA STORE
 Syntax:
@@ -1394,6 +1417,61 @@ Shows online help for a specific consumer or a list of all consumers.
 >> HELP CONSUMER Decklink Consumer
 ```
 ...Shows a detailed description of the Decklink Consumer.
+
+# Batching Commands
+
+Examples:
+```
+>>REQ abc BEGIN
+>>PLAY 1-10 GREEN
+>>REQ bbb PLAY 1-11 BLUE
+>>PLAY
+<<xxx PLAY ERROR // parsing errors immediately return an error, but the batch is continued.
+>>COMMIT
+<<202 PLAY OK
+<<RES bbb 202 PLAY OK
+<<RES abc 202 COMMIT OK
+
+>>BEGIN
+>>PLAY 1-10 GREEN
+>>DISCARD
+```
+
+## BEGIN
+Syntax:
+```
+BEGIN
+```
+Starts a command batch
+
+Example:
+```
+>> BEGIN
+```
+
+## COMMIT
+Syntax:
+```
+COMMIT
+```
+Commits a batch of commands to the channels
+
+Example:
+```
+>> COMMIT
+```
+
+## COMMIT
+Syntax:
+```
+DISCARD
+```
+Discards a batch of commands. Any pre-loaded producers will be destroyed
+
+Example:
+```
+>> DISCARD
+```
 
 # External Resources
 [1] https://ffmpeg.org/ffmpeg-filters.html
