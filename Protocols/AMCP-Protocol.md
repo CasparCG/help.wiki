@@ -249,6 +249,7 @@ Examples:
 >> PLAY 1 MY_FILE PUSH 20 EASEINSINE
 >> PLAY 1-1 MY_FILE SLIDE 10 LEFT
 >> PLAY 1-0 MY_FILE
+>> PLAY 1-10 MY_FILE STING wipe_mask 0 wipe_overlay
 ```
 Note: See `LOADBG` for additional details.
 
