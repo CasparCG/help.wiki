@@ -33,7 +33,7 @@ https://vimlesh1975.github.io/ReactCasparClient/
 ![](https://casparcgforum.org/uploads/default/original/2X/b/b0ecf95606dca2ebe401b95f4d802bcc0c58f24d.png)
 
 ## Web Animator by vimlesh1975
-Fabricjs canvas based Animator and player.
+Fabricjs canvas based designer abd Theatrejs based Animator and player.
 
 Online Client 
 https://vimlesh1975.github.io/ReactCasparClient/WebAnimator
