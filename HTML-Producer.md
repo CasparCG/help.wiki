@@ -2,4 +2,4 @@ The HTML Producer allows you to load a hosted HTML page into CasparCG. Unlike [H
 
 To use the HTML Producer in a `PLAY` command, type something like this: `PLAY 1-1 [HTML] "https://deniosoftware.com"`
 
-For a more comprehensive guide to building templates in HTML please see [this guide](https://app.gitbook.com/@chrisryanouellette/s/casparcg-html-template-guide/) by CasparCG user Christopher Ouelette.
+For a more comprehensive guide to building templates in HTML please see [this guide](https://chrisryanouellette.gitbook.io/casparcg-html-template-guide) by CasparCG user Christopher Ouelette.
