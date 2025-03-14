@@ -5,6 +5,7 @@
 * [Playout Client from SublanTV](https://github.com/SublanTV/CasparsPlayoutClient)
 * [CasparCG-Scheduler](https://github.com/cwyark/CasparCG-Scheduler)
 * [TVPlay](https://github.com/jaskie/PlayoutAutomation) (playout automation used in [TVP](https://en.wikipedia.org/wiki/Telewizja_Polska))
+* [Bridge](https://github.com/svt/bridge) - Next generation generalist client
 
 # Forks
 * [CasparCG based MAV ("EVS")](https://github.com/krzyc/CasparCG-Server)
