@@ -45,8 +45,7 @@ https://casparcgforum.org/t/webteleprompter/7277
 
 Online Client
 https://web-tele-prompter.vercel.app/
-
-https://casparcgforum.org/uploads/default/original/2X/d/dd54a515f183fe5b3e2716c343e5f5bf5c09ffdf.jpeg
+![](https://casparcgforum.org/uploads/default/original/2X/d/dd54a515f183fe5b3e2716c343e5f5bf5c09ffdf.jpeg)
 
 ## StudioLive by cambell
 StudioLive is a web-based client for studios by cambell.
