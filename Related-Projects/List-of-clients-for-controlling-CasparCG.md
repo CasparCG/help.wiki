@@ -39,6 +39,15 @@ Online Client
 https://vimlesh1975.github.io/ReactCasparClient/WebAnimator
 ![WebAnimator](https://github.com/CasparCG/help/assets/4338487/df4fb118-a5d9-4352-b972-3174a8f767fc)
 
+## WebTeleprompter
+Teleprompter software made in nextjs, with shuttlepro v2 support.
+https://casparcgforum.org/t/webteleprompter/7277
+
+Online Client
+https://web-tele-prompter.vercel.app/
+
+https://casparcgforum.org/uploads/default/original/2X/d/dd54a515f183fe5b3e2716c343e5f5bf5c09ffdf.jpeg
+
 ## StudioLive by cambell
 StudioLive is a web-based client for studios by cambell.
 You can find it on github https://github.com/saygoweb/studiolive
