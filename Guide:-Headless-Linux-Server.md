@@ -2,7 +2,7 @@
 > This has been written and tested on Ubuntu 24.04, but should be translatable to other ubuntu/debian based distributions with little effort.
 > It requires CasparCG 2.5.0 or later, earlier versions do not support running without a x11 server.
 
-The aim of this, is to setup a server to run CasparCG on startup, without needing any manual intervention or login or user session[^1].
+The aim of this, is to setup a server to run CasparCG on startup, without needing any manual intervention or login or user session.
 
 > [!NOTE]
 > This has been written and tested on Ubuntu 24.04, but should be translatable to other ubuntu/debian based distributions with little effort.
@@ -218,4 +218,4 @@ sudo systemctl start casparcg-serverBasic system setup
 Install Ubuntu 24.04 on your machine. You can choose the minimal install, and perform disk and other setup as you wish.
 ```
 
-[^1]: Copied from https://casparcg.com/docs/guides/linux-headless on 2026.03.02 14:20 UTC
+_Copied from https://casparcg.com/docs/guides/linux-headless on 2026.03.02 14:20 UTC_
