@@ -1,3 +1,6 @@
+# Server
++ [[Guide: Headless Linux Server]]
+
 # Decklink configuration
 * [[Guide: Decklink configuration and use in CasparCG (or similar software)]]
 
