@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 # Decklink card configuration for use in CasparCG (or similar software)
 
 **Important:** Applies to _Duo 2_ and _Quad 2_ card. Some other card models (newer than _Duo 2_/_Quad 2_) might have the same architecture, but anything older than _Duo 2_/_Quad 2_ will **not** work as described below.

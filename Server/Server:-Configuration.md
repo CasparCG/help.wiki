@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 All configuration of CasparCG Server is done in the text file `caspar.config` which can be edited in any text editor. If you want to change the location (for example to a faster disk) you just change the paths in the `casparcg.config` file.
 
 Use the `\` character in front of any special character, so that C:\CasparCG\ is written `C:\\CasparCG\\`

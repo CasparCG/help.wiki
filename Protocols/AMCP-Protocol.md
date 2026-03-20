@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 _Note: All commands may not be valid for versions newer than 2.0.x_
 # Table of Contents
 - [Communication](#communication)

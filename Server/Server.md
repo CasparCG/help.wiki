@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 [[/images/CasparCG_Server.jpg|alt=]]
 
 1. Input: [Producers](Producers) read, render and play content such as videos, animations, images and audio to a frame (and/or audio) buffer, known as a layer.

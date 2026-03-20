@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 The NDI Producer can play back an NDI stream that is exposed over the Network.
 
 # Usage

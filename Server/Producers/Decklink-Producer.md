@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 [[/images/DeckLink_Producer.jpg]]
 
 The Decklink producer allows video sources to be input from BlackMagic Design cards and used as CasparCG Server layers so that CasparCG Server's Mixer can then be used to manipulate the layer. Note that the DeckLink Producer is separate from the DeckLink Consumer which can be used to output from Caspar as HD/SD SDI or HDMI.

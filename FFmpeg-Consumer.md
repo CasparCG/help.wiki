@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 [[/images/Disk_Consumer.jpg]]
 
 The FFmpeg consumer forwards the output of a CasparCG channel to ffmpeg, to stream or record video. 

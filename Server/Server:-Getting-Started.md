@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 # CasparCG Server Installation
 1. Check that your system meets the System requirements.
 2. Unzip and place the CasparCG Server folder anywhere you like.

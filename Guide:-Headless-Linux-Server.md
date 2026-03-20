@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 > [!IMPORTANT]
 > This has been written and tested on Ubuntu 24.04, but should be translatable to other ubuntu/debian based distributions with little effort.
 > It requires CasparCG 2.5.0 or later, earlier versions do not support running without a x11 server.

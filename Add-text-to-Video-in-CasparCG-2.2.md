@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 To add text to video in CasparCG 2.2. 
 
 You find CasparCG 2.2 prebuilt here, [Builds ](http://builds.casparcg.com/)(under server/master)

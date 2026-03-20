@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 Available in 2.1.0 beta and NRK builds
 
 The PSD Producer is a producer that can read the Adobe Photoshop .psd file format. 

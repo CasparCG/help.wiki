@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 A CasparCG Server's channels can be compared to as a pipeline that starts with one or several input modules (called [Producers](Producers)) and ends with an output (called [Consumers](Consumers))
 
 # Layers

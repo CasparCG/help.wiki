@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 _Note: this page is outdated and should not be used as a reference any longer. For up to date information on system requirements please see the [casparcg/server](https://github.com/casparcg/server) readme file._
 
 * Intel processor capable of using [SSSE3](http://en.wikipedia.org/wiki/SSSE3) instructions. While AMD processors probably work, CasparCG Server has only been tested on Intel processors.

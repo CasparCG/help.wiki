@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 Inclusion the lists below does not imply endorsement of the products. Full functionality may not apply to each product. Please read the notes.
 
 # Blackmagic Design

@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 It's important that you set up your vision mixer (also called video switcher or production switcher) to correctly apply the key signal that CasparCG Server outputs. Unfortunately, different manufacturers use different terminology for the DSK (down-stream keying.)
 
 You generally want to use content with pre-multiplied against black (also know as linear or additive) alpha / key since content played by the [[Flash Producer]] is always pre-multiplied against black. You also want to avoid modifying the key signal in the vision mixer, so keep the settings for clip, gain, opacity/density to their defaults.

@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 Since CasparCG Server 2.0 there is an [[HTML Producer]]. The HTML producer is a modern alternative to flash templates and it allows CasparCG to display any html page.
 
 # How it works

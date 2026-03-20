@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 The HTML Producer allows you to load a hosted HTML page into CasparCG. Unlike [HTML Templates](https://github.com/CasparCG/help/wiki/Media%3A-HTML-Templates), pages loaded through the HTML Producer can't be controlled by CasparCG.
 
 To use the HTML Producer in a `PLAY` command, type something like this: `PLAY 1-1 [HTML] "https://deniosoftware.com"`

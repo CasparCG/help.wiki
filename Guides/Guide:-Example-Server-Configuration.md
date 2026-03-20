@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 Here is a list of casparcg.config files for different work.
 [https://drive.google.com/file/d/1ZOm-F4ONiMmO1XIjgFwPllU7CIROih30/view?usp=sharing](https://drive.google.com/file/d/1ZOm-F4ONiMmO1XIjgFwPllU7CIROih30/view?usp=sharing)
 

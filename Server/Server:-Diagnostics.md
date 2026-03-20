@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 See [[Server > Configuration > diagnostics|Server:-Configuration#diagnostics]] for configuration information.
 
 Note: The middle dashed line indicates "real-time", thus no "time" graphs should exceed that line.

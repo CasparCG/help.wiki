@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 # Sampling Rate
 * CasparCG Server 2.0.3 and earlier works with 32-bit, 2-channel stereo sound.
 * Embedded SDI audio via BlackMagic Design's cards is 32-bit, 2-channel stereo sound.

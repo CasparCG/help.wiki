@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This wiki is no longer maintained.** The contents have moved to the new CasparCG documentation site at **[casparcg.com/docs/wiki](https://casparcg.com/docs/wiki)**. Please update your bookmarks.
+
+
 [[/images/Mixer.jpg]]
 
 The Mixer module is where content from one (or several) producers is stacked, transformed and composited before being sent to one or several consumers.
